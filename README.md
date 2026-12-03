@@ -1,6 +1,10 @@
-# Observatorio de plenos de Don Benito
+# Política de cerca
 
-Web que resume los plenos municipales del Ayuntamiento de Don Benito. Hecha con Vite + React, sin servidor: cada pleno es un archivo JSON en `public/plenos/`.
+Web de divulgación política desde Don Benito. Tiene tres secciones: **Plenos de Don Benito** (el observatorio de plenos), **Entiende la política** (explicaciones) y **Actualidad**. Hecha con Vite + React, sin servidor:
+- cada pleno es un archivo JSON en `public/plenos/`;
+- cada artículo es un archivo Markdown (`.md`) en `src/articulos/`.
+
+Nombre, lema, contacto, pie y secciones se cambian en `src/config.js`.
 
 ---
 
@@ -76,6 +80,29 @@ Opcional: en Vercel, **Settings → Domains**, puedes cambiar el nombre a algo c
 
 El orden de `index.json` da igual: la web ordena los plenos por fecha.
 
+## 4b. Publicar un artículo (explicaciones o actualidad)
+
+1. Te paso el artículo como archivo `.md` (por ejemplo `que-son-los-presupuestos.md`). El nombre del archivo será su dirección.
+2. En GitHub, entra en `src` → `articulos`, pulsa **Add file** → **Upload files**, arrástralo y **Commit changes**.
+3. Ya está. No hay índice que tocar: la web lo detecta sola.
+
+Así es por dentro un artículo:
+
+```
+---
+titulo: ¿Qué son los presupuestos municipales?
+seccion: explica
+fecha: 2026-12-10
+resumen: Una frase que sale en la tarjeta.
+---
+
+Aquí va el texto. **Negrita**, listas con guiones, títulos con ##…
+```
+
+- `seccion` puede ser `explica` o `actualidad`.
+- Si añades `borrador: si`, el artículo no se publica.
+- Una línea sola con `[[calculadora-dhondt]]` mete la calculadora de escaños.
+
 ## 5. Cuando revises un pleno
 
 Cuando hayas comprobado las dudas de un pleno (las de `pendiente_revisar` y las de `revisar` de cada punto):
@@ -93,9 +120,9 @@ Cuando hayas comprobado las dudas de un pleno (las de `pendiente_revisar` y las 
 
 ## Cambiar textos de la web
 
+- Nombre de la web, lema, contacto, pie y secciones: `src/config.js`. Ahí está la línea `export const CONTACTO = ''` para poner tu correo o tu Instagram entre las comillas.
 - Textos de la portada: `src/Portada.jsx`.
-- Página "Sobre el proyecto": `src/AcercaDe.jsx`. Arriba hay una línea `const CONTACTO = ''` para poner tu correo o tu Instagram entre las comillas.
-- Pie de página: `src/App.jsx`.
+- Página "Quién soy": `src/AcercaDe.jsx`. Es tuya: reescríbela para que suene a ti.
 
 Se editan igual: abrir el archivo en GitHub, lápiz, cambiar, **Commit changes**.
 
