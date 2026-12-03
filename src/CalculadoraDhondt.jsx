@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Hemiciclo, { COLORES } from './Hemiciclo.jsx'
 
 // Calculadora de reparto de escaños con la ley D'Hondt. Los datos de ejemplo son inventados.
 const EJEMPLO = [
@@ -55,13 +56,16 @@ export default function CalculadoraDhondt() {
         </label>
       </div>
 
+      <Hemiciclo grupos={listas.map((l, i) => ({ nombre: l.nombre, escanos: r.asientos[i] }))} total={escanos} leyenda={false} />
+
       <div className="calc-listas">
         {listas.map((l, i) => (
           <div key={i} className={r.entran[i] ? 'calc-fila' : 'calc-fila fuera'}>
+            <span className="calc-color" style={{ background: COLORES[i % COLORES.length] }} />
             <input className="calc-nombre" value={l.nombre} onChange={(e) => cambiar(i, 'nombre', e.target.value)} aria-label="Nombre de la lista" />
             <input className="calc-votos" type="number" min="0" value={l.votos} onChange={(e) => cambiar(i, 'votos', e.target.value)} aria-label="Votos" />
             <div className="calc-barra-caja">
-              <div className="calc-barra" style={{ width: `${(r.asientos[i] / max) * 100}%` }} />
+              <div className="calc-barra" style={{ width: `${(r.asientos[i] / max) * 100}%`, background: COLORES[i % COLORES.length] }} />
               <span className="calc-escanos">{r.entran[i] ? `${r.asientos[i]} esc.` : 'no llega al umbral'}</span>
             </div>
             <button className="calc-quitar" onClick={() => setListas(listas.filter((_, j) => j !== i))} aria-label="Quitar lista" disabled={listas.length <= 2}>×</button>

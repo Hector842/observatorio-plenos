@@ -6,7 +6,7 @@ export const LEMA = 'La política, explicada claro y desde Don Benito.'
 
 // Tu correo o tu Instagram para que la gente pueda escribirte. Déjalo en '' si no quieres que salga.
 // Ejemplo: export const CONTACTO = 'politicadecerca@gmail.com'
-export const CONTACTO = ''
+export const CONTACTO = 'hector8420xd@gmail.com'
 
 // Texto del pie de página. Si algún día te afilias a un partido, cámbialo aquí y dilo en src/AcercaDe.jsx.
 export const PIE =

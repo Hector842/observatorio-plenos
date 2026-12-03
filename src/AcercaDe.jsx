@@ -5,10 +5,7 @@ export default function AcercaDe() {
   return (
     <div className="contenedor pagina">
       <article className="articulo texto">
-        <h1>Quién soy</h1>
-        <p className="entradilla">
-          Soy Héctor, de Don Benito. Estoy en 2º de Bachillerato y me interesa la política, sobre todo la que tenemos más cerca.
-        </p>
+        <h1>Sobre el proyecto</h1>
 
         <h2>Por qué hago esto</h2>
         <p>
@@ -21,17 +18,11 @@ export default function AcercaDe() {
           todo lo demás: cómo se reparten los escaños, qué es una investidura o por qué un presupuesto importa.
         </p>
 
-        <h2>Cómo lo hago</h2>
-        <p>
-          Veo el vídeo del pleno y uso su transcripción automática. Me ayudo de inteligencia artificial para ordenar las notas
-          y después lo reviso yo. Mientras no lo he revisado del todo, el pleno sale marcado como <strong>borrador</strong>,
-          para que lo sepas.
-        </p>
-
         <h2>Mis reglas</h2>
         <ul>
           <li>Cuento lo que pasa, no lo que opino. Cada frase va con quien la dijo.</li>
           <li>Si no sé cómo votó cada grupo, no me lo invento.</li>
+          <li>Si un resumen aún no está revisado del todo, sale marcado como <strong>borrador</strong>.</li>
           <li>Si me equivoco, lo corrijo y lo digo.</li>
           <li>No milito en ningún partido. Si eso cambia, lo pondré aquí.</li>
         </ul>
@@ -39,7 +30,7 @@ export default function AcercaDe() {
         <h2>Escríbeme</h2>
         <p>
           ¿Has visto un error? ¿Hay algo que no entiendes y quieres que lo explique? Me ayuda mucho saberlo.
-          {CONTACTO ? <> Escríbeme a <strong>{CONTACTO}</strong>.</> : ' Muy pronto pondré aquí cómo contactarme.'}
+          {CONTACTO ? <> Escríbeme a <a href={`mailto:${CONTACTO}`}><strong>{CONTACTO}</strong></a>.</> : ' Muy pronto pondré aquí cómo contactarme.'}
         </p>
       </article>
     </div>

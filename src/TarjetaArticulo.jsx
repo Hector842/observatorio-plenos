@@ -5,6 +5,7 @@ export default function TarjetaArticulo({ articulo }) {
   const seccion = SECCIONES.find((s) => s.id === articulo.seccion)
   return (
     <a href={`#/articulo/${articulo.slug}`} className="tarjeta tarjeta-enlace tarjeta-articulo">
+      {articulo.icono && <div className={`tarjeta-portada portada-${articulo.seccion}`} aria-hidden="true">{articulo.icono}</div>}
       <div className="tarjeta-meta">
         <span className={`etiqueta etiqueta-${articulo.seccion}`}>{seccion?.corto ?? articulo.seccion}</span>
         <span>{articulo.minutos} min de lectura</span>

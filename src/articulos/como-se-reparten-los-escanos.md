@@ -1,6 +1,7 @@
 ---
 titulo: ¿Cómo se reparten los escaños? La ley D'Hondt, explicada
 seccion: explica
+icono: 🧮
 fecha: 2026-12-03
 resumen: Votas a una lista, pero ¿cómo se convierten esos votos en concejales o diputados? Te lo explico paso a paso y puedes probarlo tú mismo.
 ---

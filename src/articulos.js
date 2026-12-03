@@ -26,6 +26,7 @@ export const ARTICULOS = Object.entries(archivos)
       seccion: datos.seccion || 'explica',
       fecha: datos.fecha || '',
       resumen: datos.resumen || '',
+      icono: datos.icono || '',
       borrador: datos.borrador === 'si' || datos.borrador === 'sí',
       minutos: Math.max(1, Math.round(palabras / 200)),
       cuerpo,

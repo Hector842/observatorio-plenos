@@ -200,8 +200,8 @@ h3 { font-size: 1.15rem; }
 .calc-fila { display: grid; grid-template-columns: 1fr 110px 1.3fr 32px; gap: 8px; align-items: center; }
 .calc-fila.fuera { opacity: 0.55; }
 .calc-barra-caja { position: relative; height: 36px; background: var(--fondo); border-radius: 8px; overflow: hidden; }
-.calc-barra { height: 100%; background: var(--tinta); opacity: 0.85; transition: width 0.3s; }
-.calc-escanos { position: absolute; inset: 0; display: flex; align-items: center; padding-left: 10px; font-weight: 600; font-size: 0.88rem; mix-blend-mode: difference; color: #fff; }
+.calc-barra { height: 100%; opacity: 0.35; transition: width 0.3s; }
+.calc-escanos { position: absolute; inset: 0; display: flex; align-items: center; padding-left: 10px; font-weight: 600; font-size: 0.88rem; color: var(--texto); }
 .calc-quitar { background: none; border: none; font-size: 1.3rem; color: var(--texto-suave); cursor: pointer; }
 .calc-quitar:disabled { opacity: 0.3; cursor: default; }
 .calc-pie { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
@@ -236,3 +236,38 @@ h3 { font-size: 1.15rem; }
   .tarjeta { padding: 15px; }
   .portada-hero { padding: 36px 0 28px; }
 }
+
+/* Gráficos y esquemas */
+.grafico { margin: 28px 0; padding: 20px; background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); }
+.grafico-titulo { font-family: var(--serif); font-weight: 700; font-size: 1.1rem; margin: 0 0 12px; }
+.hemiciclo { margin: 8px auto 4px; max-width: 420px; text-align: center; }
+.hemiciclo svg { width: 100%; height: auto; display: block; }
+.hemiciclo-total { font-family: var(--serif); font-weight: 700; font-size: 0.22px; fill: var(--texto); }
+.hemiciclo figcaption { margin-top: 6px; }
+.calculadora .hemiciclo { max-width: 360px; margin-bottom: 14px; }
+.leyenda { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font-size: 0.85rem; color: var(--texto-suave); }
+.leyenda span { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+.calc-fila { grid-template-columns: 12px 1fr 110px 1.3fr 32px; }
+.calc-color { width: 12px; height: 12px; border-radius: 50%; }
+@media (max-width: 560px) {
+  .calc-fila { grid-template-columns: 12px 1fr 90px 28px; }
+  .calc-barra-caja { grid-column: 1 / 4; grid-row: 2; }
+  .calc-quitar { grid-column: 4; grid-row: 1; }
+}
+
+.pasos { list-style: none; padding: 0; margin: 0; position: relative; }
+.paso { display: flex; gap: 14px; position: relative; padding-bottom: 18px; }
+.paso:not(:last-child)::before { content: ''; position: absolute; left: 17px; top: 36px; bottom: 0; width: 2px; background: var(--borde); }
+.paso-n { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--acento-suave); color: var(--texto); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.95rem; }
+.paso-final .paso-n { background: var(--tinta); color: var(--fondo); }
+.paso strong { display: block; padding-top: 6px; }
+.paso p { margin: 2px 0 0; font-size: 0.95rem; color: var(--texto-suave); }
+.paso-rama { font-size: 0.9rem !important; }
+.texto .pasos li + li { margin-top: 0; }
+
+/* Portadas de las tarjetas de artículos */
+.tarjeta-portada { margin: -18px -20px 14px; height: 110px; border-radius: var(--radio) var(--radio) 0 0; display: flex; align-items: center; justify-content: center; font-size: 3rem; background: radial-gradient(circle at 30% 20%, var(--acento-suave), var(--fondo) 75%); border-bottom: 1px solid var(--borde); }
+.portada-actualidad { background: radial-gradient(circle at 70% 30%, var(--acento-suave), var(--superficie) 70%); }
+@media (max-width: 520px) { .tarjeta-portada { margin: -15px -15px 12px; } }
+.articulo-icono { font-size: 3rem; margin-bottom: 8px; }
+.pie-contacto { margin-top: 10px !important; }

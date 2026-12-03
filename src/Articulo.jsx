@@ -3,11 +3,17 @@ import { buscarArticulo, trocear, articulosDe } from './articulos.js'
 import { NOMBRE, SECCIONES } from './config.js'
 import { formatearFecha } from './datos.js'
 import CalculadoraDhondt from './CalculadoraDhondt.jsx'
+import { HemicicloPleno } from './Hemiciclo.jsx'
+import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno } from './Esquemas.jsx'
 import TarjetaArticulo from './TarjetaArticulo.jsx'
 
 // Piezas interactivas que se pueden meter en un artículo escribiendo [[nombre]] en una línea sola.
 const PIEZAS = {
   'calculadora-dhondt': CalculadoraDhondt,
+  'hemiciclo-pleno': HemicicloPleno,
+  'esquema-investidura': EsquemaInvestidura,
+  'esquema-alcalde': EsquemaAlcalde,
+  'pasos-pleno': PasosPleno,
 }
 
 export default function Articulo({ slug }) {
@@ -33,6 +39,7 @@ export default function Articulo({ slug }) {
       <article className="articulo">
         <a href={`#${seccion?.ruta ?? '/'}`} className="volver">← {seccion?.titulo ?? 'Inicio'}</a>
         <header>
+          {articulo.icono && <div className="articulo-icono" aria-hidden="true">{articulo.icono}</div>}
           <h1>{articulo.titulo}</h1>
           {articulo.resumen && <p className="entradilla">{articulo.resumen}</p>}
           <p className="tarjeta-meta">

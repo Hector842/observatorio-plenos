@@ -1,6 +1,7 @@
 ---
 titulo: ¿Qué es un pleno municipal y por qué te debería importar?
 seccion: explica
+icono: 🏛️
 fecha: 2026-12-02
 resumen: Es la reunión donde se decide lo importante de tu ciudad. Quién está, qué se vota y cómo se vota, en cinco minutos.
 ---
@@ -8,6 +9,8 @@ resumen: Es la reunión donde se decide lo importante de tu ciudad. Quién está
 El **pleno** es la reunión de todos los concejales del Ayuntamiento, presidida por el alcalde o la alcaldesa. Es el órgano que aprueba lo importante: los **presupuestos**, las **ordenanzas** (las normas del municipio, como las tasas o las terrazas), los cambios urbanísticos y muchos acuerdos más.
 
 ## Quién se sienta ahí
+
+[[hemiciclo-pleno]]
 
 En Don Benito son **21 concejales**, elegidos en las elecciones municipales cada cuatro años. Los concejales de cada partido forman un **grupo municipal**.
 
@@ -20,6 +23,8 @@ En Don Benito son **21 concejales**, elegidos en las elecciones municipales cada
 En los municipios de más de 20.000 habitantes, como Don Benito, hay un **pleno ordinario cada mes**. Además puede haber **plenos extraordinarios** cuando hace falta tratar algo concreto.
 
 ## Cómo va un pleno
+
+[[pasos-pleno]]
 
 1. **Orden del día.** Se publica antes y dice qué se va a tratar.
 2. **Debate y votación de cada punto.** Antes del pleno, los puntos suelen pasar por una **comisión informativa**, donde se discuten con más detalle.
