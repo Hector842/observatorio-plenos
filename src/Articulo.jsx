@@ -1,0 +1,61 @@
+import { useEffect } from 'react'
+import { buscarArticulo, trocear, articulosDe } from './articulos.js'
+import { NOMBRE, SECCIONES } from './config.js'
+import { formatearFecha } from './datos.js'
+import CalculadoraDhondt from './CalculadoraDhondt.jsx'
+import TarjetaArticulo from './TarjetaArticulo.jsx'
+
+// Piezas interactivas que se pueden meter en un artículo escribiendo [[nombre]] en una línea sola.
+const PIEZAS = {
+  'calculadora-dhondt': CalculadoraDhondt,
+}
+
+export default function Articulo({ slug }) {
+  const articulo = buscarArticulo(slug)
+
+  useEffect(() => {
+    if (articulo) document.title = `${articulo.titulo} · ${NOMBRE}`
+  }, [articulo])
+
+  if (!articulo)
+    return (
+      <div className="contenedor pagina">
+        <a href="#/" className="volver">← Inicio</a>
+        <p className="aviso aviso-error">No existe ese artículo.</p>
+      </div>
+    )
+
+  const seccion = SECCIONES.find((s) => s.id === articulo.seccion)
+  const otros = articulosDe(articulo.seccion).filter((a) => a.slug !== slug).slice(0, 2)
+
+  return (
+    <div className="contenedor pagina">
+      <article className="articulo">
+        <a href={`#${seccion?.ruta ?? '/'}`} className="volver">← {seccion?.titulo ?? 'Inicio'}</a>
+        <header>
+          <h1>{articulo.titulo}</h1>
+          {articulo.resumen && <p className="entradilla">{articulo.resumen}</p>}
+          <p className="tarjeta-meta">
+            {articulo.fecha && <span>{formatearFecha(articulo.fecha)}</span>}
+            <span>· {articulo.minutos} min de lectura</span>
+          </p>
+        </header>
+        <div className="texto">
+          {trocear(articulo.cuerpo).map((t, i) => {
+            if (t.html) return <div key={i} dangerouslySetInnerHTML={{ __html: t.html }} />
+            const Pieza = PIEZAS[t.pieza]
+            return Pieza ? <Pieza key={i} /> : null
+          })}
+        </div>
+      </article>
+      {otros.length > 0 && (
+        <section className="bloque">
+          <div className="bloque-cabecera"><h2>Sigue leyendo</h2></div>
+          <div className="rejilla-articulos">
+            {otros.map((a) => <TarjetaArticulo key={a.slug} articulo={a} />)}
+          </div>
+        </section>
+      )}
+    </div>
+  )
+}

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { cargarPleno, formatearFecha, nombreSesion, CATEGORIAS, RESULTADOS, TIPOS_VOTO } from './datos.js'
+import { NOMBRE } from './config.js'
 
 function Votacion({ votacion }) {
   if (!votacion) return <p className="voto voto-sin">Sin votación</p>
@@ -35,33 +36,37 @@ function Punto({ punto }) {
 export default function Pleno({ id }) {
   const [pleno, setPleno] = useState(null)
   const [error, setError] = useState(null)
+  const [filtro, setFiltro] = useState('todas')
 
   useEffect(() => {
+    setFiltro('todas')
     setPleno(null)
     setError(null)
     cargarPleno(id)
       .then((p) => {
         setPleno(p)
-        document.title = `${nombreSesion(p.tipo)} del ${formatearFecha(p.fecha)} · Observatorio de plenos`
+        document.title = `${nombreSesion(p.tipo)} del ${formatearFecha(p.fecha)} · ${NOMBRE}`
       })
       .catch((e) => setError(e.message))
   }, [id])
 
   if (error)
     return (
-      <>
-        <a href="#/" className="volver">← Todos los plenos</a>
+      <div className="contenedor pagina">
+        <a href="#/plenos" className="volver">← Todos los plenos</a>
         <p className="aviso aviso-error">{error}</p>
-      </>
+      </div>
     )
-  if (!pleno) return <p className="cargando">Cargando…</p>
+  if (!pleno) return <div className="contenedor pagina"><p className="cargando">Cargando…</p></div>
 
   const votados = pleno.puntos.filter((p) => p.votacion)
   const unanimes = votados.filter((p) => p.votacion.tipo === 'unanimidad').length
+  const categorias = [...new Set(pleno.puntos.map((p) => p.categoria))]
+  const puntosVisibles = filtro === 'todas' ? pleno.puntos : pleno.puntos.filter((p) => p.categoria === filtro)
 
   return (
-    <>
-      <a href="#/" className="volver">← Todos los plenos</a>
+    <div className="contenedor pagina">
+      <a href="#/plenos" className="volver">← Todos los plenos</a>
 
       <header className="pleno-cabecera">
         <p className="tarjeta-meta">{nombreSesion(pleno.tipo)} · {pleno.municipio}</p>
@@ -91,9 +96,36 @@ export default function Pleno({ id }) {
         </ul>
       </section>
 
+      {votados.length > 0 && (
+        <section>
+          <h2 className="seccion-titulo">Votaciones de un vistazo</h2>
+          <ul className="vistazo">
+            {votados.map((p) => (
+              <li key={p.n}>
+                <a href={`#/pleno/${pleno.id}`} onClick={(e) => { e.preventDefault(); setFiltro('todas'); setTimeout(() => document.getElementById(`punto-${p.n}`)?.scrollIntoView({ behavior: 'smooth' }), 0) }}>
+                  <span className="vistazo-titulo">{p.titulo}</span>
+                  <span className={`resultado resultado-${p.votacion.resultado}`}>
+                    {RESULTADOS[p.votacion.resultado] ?? p.votacion.resultado}
+                    {p.votacion.tipo === 'unanimidad' ? ' · unanimidad' : p.votacion.tipo === 'mayoria' ? ' · mayoría' : ''}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section>
-        <h2 className="seccion-titulo">Orden del día</h2>
-        {pleno.puntos.map((p) => (
+        <h2 className="seccion-titulo">Orden del día, punto por punto</h2>
+        <div className="filtros" role="group" aria-label="Filtrar por tema">
+          <button className={filtro === 'todas' ? 'filtro activo' : 'filtro'} onClick={() => setFiltro('todas')}>Todos</button>
+          {categorias.map((c) => (
+            <button key={c} className={filtro === c ? 'filtro activo' : 'filtro'} onClick={() => setFiltro(c)}>
+              {CATEGORIAS[c] ?? c}
+            </button>
+          ))}
+        </div>
+        {puntosVisibles.map((p) => (
           <Punto key={p.n} punto={p} />
         ))}
       </section>
@@ -141,6 +173,6 @@ export default function Pleno({ id }) {
           </>
         )}
       </section>
-    </>
+    </div>
   )
 }

@@ -28,8 +28,14 @@ export async function cargarTodos() {
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 
 export function formatearFecha(iso) {
+  if (!iso) return ''
   const [a, m, d] = iso.split('-').map(Number)
   return `${d} de ${MESES[m - 1]} de ${a}`
+}
+
+export function mesYAnio(iso) {
+  const [a, m] = iso.split('-').map(Number)
+  return `${MESES[m - 1]} ${a}`
 }
 
 export const CATEGORIAS = {
@@ -53,7 +59,7 @@ export const RESULTADOS = {
   aprobado: 'Aprobado',
   rechazado: 'Rechazado',
   retirado: 'Retirado',
-  sobre_la_mesa: 'Queda sobre la mesa',
+  sobre_la_mesa: 'Sobre la mesa',
 }
 
 export const TIPOS_VOTO = {
