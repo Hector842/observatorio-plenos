@@ -15,6 +15,11 @@ function leerCabecera(texto) {
   return { datos, cuerpo: m[2] }
 }
 
+function hoy() {
+  const d = new Date()
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+}
+
 export const ARTICULOS = Object.entries(archivos)
   .map(([ruta, texto]) => {
     const slug = ruta.split('/').pop().replace(/\.md$/, '')
@@ -32,7 +37,8 @@ export const ARTICULOS = Object.entries(archivos)
       cuerpo,
     }
   })
-  .filter((a) => !a.borrador)
+  // Un artículo con fecha futura no se muestra hasta ese día (así se pueden dejar programados).
+  .filter((a) => !a.borrador && (!a.fecha || a.fecha <= hoy()))
   .sort((a, b) => b.fecha.localeCompare(a.fecha))
 
 export function articulosDe(seccion) {

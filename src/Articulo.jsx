@@ -4,7 +4,7 @@ import { NOMBRE, SECCIONES } from './config.js'
 import { formatearFecha } from './datos.js'
 import CalculadoraDhondt from './CalculadoraDhondt.jsx'
 import { HemicicloPleno } from './Hemiciclo.jsx'
-import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno } from './Esquemas.jsx'
+import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno, FechasApertura, PasosReglamento, TresTemas } from './Esquemas.jsx'
 import TarjetaArticulo from './TarjetaArticulo.jsx'
 
 // Piezas interactivas que se pueden meter en un artículo escribiendo [[nombre]] en una línea sola.
@@ -14,6 +14,9 @@ const PIEZAS = {
   'esquema-investidura': EsquemaInvestidura,
   'esquema-alcalde': EsquemaAlcalde,
   'pasos-pleno': PasosPleno,
+  'fechas-apertura': FechasApertura,
+  'pasos-reglamento': PasosReglamento,
+  'tres-temas': TresTemas,
 }
 
 export default function Articulo({ slug }) {

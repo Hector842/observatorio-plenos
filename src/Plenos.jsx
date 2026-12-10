@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { cargarTodos, formatearFecha, nombreSesion } from './datos.js'
 import { SECCIONES } from './config.js'
+import { articulosDe } from './articulos.js'
+import TarjetaArticulo from './TarjetaArticulo.jsx'
 
 export default function Plenos() {
   const [plenos, setPlenos] = useState(null)
@@ -46,6 +48,15 @@ export default function Plenos() {
           )
         })}
       </ul>
+
+      {articulosDe('plenos').length > 0 && (
+        <section className="bloque">
+          <div className="bloque-cabecera"><h2>Lo más importante, explicado</h2></div>
+          <div className="rejilla-articulos">
+            {articulosDe('plenos').map((a) => <TarjetaArticulo key={a.slug} articulo={a} />)}
+          </div>
+        </section>
+      )}
     </div>
   )
 }
