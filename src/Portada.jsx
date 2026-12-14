@@ -52,7 +52,6 @@ export default function Portada() {
               <div className="destacado-cuerpo">
                 <div className="tarjeta-meta">
                   <span>{nombreSesion(ultimo.tipo)}</span>
-                  {ultimo.estado_revision === 'borrador' && <span className="etiqueta etiqueta-borrador">Borrador</span>}
                 </div>
                 <p className="destacado-resumen">{ultimo.resumen_general}</p>
                 <ul className="mini-cifras">

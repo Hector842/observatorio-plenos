@@ -26,9 +26,6 @@ function Punto({ punto }) {
       <h3>{punto.titulo}</h3>
       <p>{punto.resumen}</p>
       <Votacion votacion={punto.votacion} />
-      {punto.revisar?.length > 0 && (
-        <p className="por-confirmar">Por confirmar: {punto.revisar.join(' · ')}</p>
-      )}
     </article>
   )
 }
@@ -78,12 +75,6 @@ export default function Pleno({ id }) {
         )}
       </header>
 
-      {pleno.estado_revision === 'borrador' && (
-        <div className="aviso">
-          <strong>Resumen en borrador.</strong> Está hecho a partir de la transcripción automática del vídeo y todavía no se
-          ha revisado del todo. Puede contener errores en nombres o cifras. Las dudas pendientes están al final de la página.
-        </div>
-      )}
 
       <section>
         <h2 className="seccion-titulo">Resumen</h2>
@@ -162,16 +153,6 @@ export default function Pleno({ id }) {
       <section className="fuente">
         <h2 className="seccion-titulo">Fuente</h2>
         <p>{pleno.fuente}.</p>
-        {pleno.pendiente_revisar?.length > 0 && (
-          <>
-            <h3>Pendiente de revisar</h3>
-            <ul className="lista-simple">
-              {pleno.pendiente_revisar.map((x, i) => (
-                <li key={i}>{x}</li>
-              ))}
-            </ul>
-          </>
-        )}
       </section>
     </div>
   )

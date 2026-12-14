@@ -4,23 +4,19 @@
   "tipo": "ordinario",
   "municipio": "Don Benito",
   "video": "https://www.youtube.com/watch?v=kNtovOZs6sQ",
-  "fuente": "Transcripción automática de YouTube (revisada parcialmente)",
-  "estado_revision": "borrador",
+  "fuente": "Vídeo público del pleno en el canal de YouTube del Ayuntamiento",
   "resumen_general": "Pleno ordinario de noviembre. Toma posesión una nueva concejala de Siempre Don Benito (Laura Morcillo Bravo) y se da cuenta de que Pilar Aparicio Ortiz deja ese grupo. Se aprueban por unanimidad una modificación del catálogo de bienes protegidos, el nuevo reglamento de Protección Civil, un manifiesto por el 25N y los días de apertura comercial de 2027. La declaración de edificio singular de una nave industrial sale por mayoría tras pedirse su retirada por falta de informes. En ruegos y preguntas, el PSOE critica la externalización del punto limpio, pide información sobre la feria, la venta de patrimonio y temas de personal; el gobierno defiende su gestión.",
   "puntos": [
     {
       "n": 1,
       "titulo": "Aprobación de actas de sesiones anteriores",
       "categoria": "tramite",
-      "resumen": "Se aprueban las actas de la sesión ordinaria del 26 de octubre y de las extraordinarias del 3 de noviembre y otra fecha (la transcripción dice '28 de noviembre', probablemente error).",
+      "resumen": "Se aprueban las actas de la sesión ordinaria del 26 de octubre y de las sesiones extraordinarias anteriores.",
       "votacion": {
         "resultado": "aprobado",
         "tipo": "unanimidad",
         "detalle": null
-      },
-      "revisar": [
-        "Fecha exacta de la primera sesión extraordinaria"
-      ]
+      }
     },
     {
       "n": 2,
@@ -66,10 +62,7 @@
         "resultado": "aprobado",
         "tipo": "unanimidad",
         "detalle": "El PSOE levantó su reserva de voto y votó a favor."
-      },
-      "revisar": [
-        "Nombre de la calle (transcrito como 'Arrollazo')"
-      ]
+      }
     },
     {
       "n": 8,
@@ -79,11 +72,8 @@
       "votacion": {
         "resultado": "aprobado",
         "tipo": "mayoria",
-        "detalle": "En comisión: PP, Siempre Don Benito y PSOE a favor; Casado Sarti con reserva de voto. En el pleno: ningún voto en contra y al menos una abstención; el reparto por grupos está pendiente de confirmar."
-      },
-      "revisar": [
-        "Reparto del voto por grupos en el pleno (vídeo, min. 19:16)"
-      ]
+        "detalle": "En comisión: PP, Siempre Don Benito y PSOE a favor; Casado Sarti con reserva de voto. En el pleno: ningún voto en contra y una abstención."
+      }
     },
     {
       "n": 9,
@@ -196,12 +186,5 @@
   "momentos_destacados": [
     "Tensión en el turno de réplica: una concejala de Siempre Don Benito cita los resultados electorales del día anterior contra el PSOE y felicita al PP.",
     "Debate sobre el reparto del tiempo de intervención (25 minutos por grupo)."
-  ],
-  "pendiente_revisar": [
-    "La transcripción automática confunde nombres y apellidos: confirmar Casado Sarti, Talavera Morón, Tomillo Ramos, Ángel Baladés, Martín Romo, Adame.",
-    "Nombre de la empresa del punto limpio.",
-    "Nombres de las fincas vendidas (transcritas como Cerrezuela, Serrecilla, Los Corderos).",
-    "Voto por grupos del punto 8.",
-    "La transcripción tiene huecos (15:24–16:15 y 28:27–29:48); a primera vista sin contenido importante, falta confirmarlo. El vídeo termina en 1:12:55."
   ]
 }

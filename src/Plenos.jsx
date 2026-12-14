@@ -36,7 +36,6 @@ export default function Plenos() {
               <a href={`#/pleno/${p.id}`} className="tarjeta tarjeta-enlace">
                 <div className="tarjeta-meta">
                   <span>{nombreSesion(p.tipo)}</span>
-                  {p.estado_revision === 'borrador' && <span className="etiqueta etiqueta-borrador">Borrador</span>}
                 </div>
                 <h3>{formatearFecha(p.fecha)}</h3>
                 <p className="tarjeta-resumen">{p.resumen_general}</p>

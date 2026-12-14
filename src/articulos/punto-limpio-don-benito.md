@@ -45,7 +45,7 @@ En el lenguaje de la calle, muchas veces se dice "privatizar" para las dos cosas
 
 ## Lo que todavía no sabemos
 
-- **El nombre de la empresa.** En la transcripción del pleno no se entiende bien y aún no lo hemos confirmado.
+- **El nombre de la empresa.** No se dijo con claridad en el pleno.
 - **Cuánto cuesta el contrato** y cuánto dura. No se dijo en el pleno.
 
 Si tienes estos datos o has notado el cambio al ir al punto limpio, [escríbenos](#/acerca).

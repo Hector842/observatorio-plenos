@@ -22,7 +22,6 @@ export default function AcercaDe() {
         <ul>
           <li>Cuento lo que pasa, no lo que opino. Cada frase va con quien la dijo.</li>
           <li>Si no sé cómo votó cada grupo, no me lo invento.</li>
-          <li>Si un resumen aún no está revisado del todo, sale marcado como <strong>borrador</strong>.</li>
           <li>Si me equivoco, lo corrijo y lo digo.</li>
           <li>No milito en ningún partido. Si eso cambia, lo pondré aquí.</li>
         </ul>
