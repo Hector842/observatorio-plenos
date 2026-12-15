@@ -123,3 +123,86 @@ export function TresTemas() {
     </div>
   )
 }
+
+// Barras horizontales sencillas. datos: [{ etiqueta, valor, texto, destacar }]
+export function Barras({ titulo, datos, pie }) {
+  const max = Math.max(...datos.map((d) => d.valor))
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">{titulo}</p>
+      <ul className="barras">
+        {datos.map((d) => (
+          <li key={d.etiqueta} className={d.destacar ? 'destacar' : ''}>
+            <span className="barras-etiqueta">{d.etiqueta}</span>
+            <span className="barras-pista">
+              <span className="barras-relleno" style={{ width: `${(d.valor / max) * 100}%` }} />
+            </span>
+            <span className="barras-valor">{d.texto}</span>
+          </li>
+        ))}
+      </ul>
+      {pie && <p className="nota">{pie}</p>}
+    </div>
+  )
+}
+
+export function SueldosAlcaldia() {
+  return (
+    <Barras
+      titulo="Sueldo de la alcaldía, al año (brutos)"
+      datos={[
+        { etiqueta: 'Badajoz', valor: 76475, texto: '76.475 €' },
+        { etiqueta: 'Mérida', valor: 73067, texto: '73.067 €' },
+        { etiqueta: 'Villanueva de la Serena', valor: 58716, texto: '58.716 €' },
+        { etiqueta: 'Don Benito', valor: 38200, texto: '38.200 €', destacar: true },
+      ]}
+      pie="Don Benito: sueldo aprobado en julio de 2025. Resto de ciudades: datos de 2024 del Ministerio de Hacienda (ISPA)."
+    />
+  )
+}
+
+export function TiposDedicacion() {
+  const tipos = [
+    { icono: '💼', titulo: 'Dedicación exclusiva', cifra: '37.500 €', texto: 'Al año. Trabajan solo para el Ayuntamiento, a jornada completa.' },
+    { icono: '🕐', titulo: 'Dedicación parcial', cifra: '22.500 €', texto: 'Al año. Compaginan el cargo con otro trabajo.' },
+    { icono: '🪑', titulo: 'Sin dedicación', cifra: 'Por asistencia', texto: 'Sin sueldo fijo: cobran una cantidad por cada pleno o comisión a la que van.' },
+  ]
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">Tres formas de cobrar</p>
+      <div className="tipos">
+        {tipos.map((t) => (
+          <div key={t.titulo} className="tipo">
+            <span className="tipo-icono" aria-hidden="true">{t.icono}</span>
+            <strong>{t.titulo}</strong>
+            <span className="tipo-cifra">{t.cifra}</span>
+            <span className="tipo-texto">{t.texto}</span>
+          </div>
+        ))}
+      </div>
+      <p className="nota">Cifras aprobadas por el pleno en junio de 2023, al empezar el mandato.</p>
+    </div>
+  )
+}
+
+export function CincoCosas() {
+  const cosas = [
+    { icono: '💼', titulo: 'Trabajo', texto: 'Hasta un 65 % menos de impuesto de obras para empresas que creen empleo fijo.', ancla: 'trabajo' },
+    { icono: '🏠', titulo: 'Vivienda', texto: 'La mitad de impuesto para construir viviendas de protección oficial.', ancla: 'vivienda' },
+    { icono: '🗣️', titulo: 'Idiomas', texto: 'La nueva Escuela Oficial de Idiomas, declarada de especial interés.', ancla: 'idiomas' },
+    { icono: '🛍️', titulo: 'Si trabajas en una tienda', texto: '29 de marzo y 26 de diciembre de 2027: apertura especial.', ancla: 'tiendas' },
+    { icono: '🗳️', titulo: 'Tu primer voto', texto: 'Municipales previstas para el 23 de mayo de 2027.', ancla: 'voto' },
+  ]
+  return (
+    <div className="tres-temas">
+      {cosas.map((c, i) => (
+        <div key={c.ancla} className="tema">
+          <span className="tema-n">{i + 1}</span>
+          <span className="tema-icono" aria-hidden="true">{c.icono}</span>
+          <strong>{c.titulo}</strong>
+          <span className="tema-texto">{c.texto}</span>
+        </div>
+      ))}
+    </div>
+  )
+}

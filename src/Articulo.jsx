@@ -3,8 +3,8 @@ import { buscarArticulo, trocear, articulosDe } from './articulos.js'
 import { NOMBRE, SECCIONES } from './config.js'
 import { formatearFecha } from './datos.js'
 import CalculadoraDhondt from './CalculadoraDhondt.jsx'
-import { HemicicloPleno } from './Hemiciclo.jsx'
-import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno, FechasApertura, PasosReglamento, TresTemas } from './Esquemas.jsx'
+import { HemicicloPleno, HemicicloDonBenito2023 } from './Hemiciclo.jsx'
+import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno, FechasApertura, PasosReglamento, TresTemas, SueldosAlcaldia, TiposDedicacion, CincoCosas } from './Esquemas.jsx'
 import TarjetaArticulo from './TarjetaArticulo.jsx'
 
 // Piezas interactivas que se pueden meter en un artículo escribiendo [[nombre]] en una línea sola.
@@ -17,6 +17,10 @@ const PIEZAS = {
   'fechas-apertura': FechasApertura,
   'pasos-reglamento': PasosReglamento,
   'tres-temas': TresTemas,
+  'sueldos-alcaldia': SueldosAlcaldia,
+  'tipos-dedicacion': TiposDedicacion,
+  'cinco-cosas': CincoCosas,
+  'hemiciclo-2023': HemicicloDonBenito2023,
 }
 
 export default function Articulo({ slug }) {

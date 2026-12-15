@@ -288,3 +288,24 @@ h3 { font-size: 1.15rem; }
 .tema-texto { color: var(--texto-suave); font-size: 0.92rem; flex: 1; }
 .tema .etiqueta { align-self: flex-start; }
 .texto h2[id] { scroll-margin-top: 80px; }
+
+/* Barras */
+.barras { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.barras li { display: grid; grid-template-columns: 1fr; gap: 4px; }
+.barras-etiqueta { font-size: 0.92rem; }
+.barras-pista { position: relative; height: 26px; background: var(--fondo); border-radius: 6px; overflow: hidden; }
+.barras-relleno { display: block; height: 100%; background: var(--texto-suave); opacity: 0.45; border-radius: 6px; }
+.barras li.destacar .barras-relleno { background: var(--acento); opacity: 1; }
+.barras li.destacar .barras-etiqueta { font-weight: 600; }
+.barras-valor { font-weight: 600; font-size: 0.92rem; }
+@media (min-width: 560px) {
+  .barras li { grid-template-columns: 170px 1fr 90px; align-items: center; gap: 12px; }
+  .barras-valor { text-align: right; }
+}
+
+/* Tipos de dedicación */
+.tipos { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.tipo { display: flex; flex-direction: column; gap: 4px; padding: 14px; background: var(--fondo); border-radius: 12px; }
+.tipo-icono { font-size: 1.6rem; }
+.tipo-cifra { font-family: var(--serif); font-size: 1.6rem; font-weight: 700; color: var(--acento); }
+.tipo-texto { font-size: 0.9rem; color: var(--texto-suave); }

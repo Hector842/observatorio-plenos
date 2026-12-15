@@ -62,3 +62,20 @@ export function HemicicloPleno() {
     </div>
   )
 }
+
+// Resultado de las municipales de 2023 en Don Benito.
+export function HemicicloDonBenito2023() {
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">Así quedó el pleno tras las elecciones de 2023</p>
+      <Hemiciclo
+        total={21}
+        grupos={[
+          { nombre: 'PSOE', escanos: 9 },
+          { nombre: 'Siempre Don Benito', escanos: 7 },
+          { nombre: 'PP', escanos: 5 },
+        ]}
+      />
+    </div>
+  )
+}
