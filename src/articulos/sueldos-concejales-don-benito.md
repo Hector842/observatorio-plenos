@@ -2,6 +2,7 @@
 titulo: ¿Cuánto cobra un concejal de Don Benito?
 seccion: actualidad
 icono: 💶
+borrador: si
 fecha: 2026-12-15
 resumen: La alcaldesa, los concejales con sueldo y los que solo cobran por ir a los plenos. Todas las cifras, de dónde salen y cómo se comparan con otras ciudades.
 ---

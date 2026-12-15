@@ -2,6 +2,7 @@
 titulo: ¿Quién gobierna Don Benito y por qué?
 seccion: explica
 icono: 🏛️
+borrador: si
 fecha: 2026-12-15
 resumen: El PSOE fue el partido con más concejales en 2023, pero gobiernan PP y Siempre Don Benito. Te explicamos cómo es posible, cómo funciona el pacto y por qué la alcaldía ha cambiado de manos.
 ---
