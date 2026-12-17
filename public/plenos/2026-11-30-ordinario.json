@@ -4,14 +4,14 @@
   "tipo": "ordinario",
   "municipio": "Don Benito",
   "video": "https://www.youtube.com/watch?v=kNtovOZs6sQ",
-  "fuente": "Vídeo público del pleno en el canal de YouTube del Ayuntamiento",
-  "resumen_general": "Pleno ordinario de noviembre. Toma posesión una nueva concejala de Siempre Don Benito (Laura Morcillo Bravo) y se da cuenta de que Pilar Aparicio Ortiz deja ese grupo. Se aprueban por unanimidad una modificación del catálogo de bienes protegidos, el nuevo reglamento de Protección Civil, un manifiesto por el 25N y los días de apertura comercial de 2027. La declaración de edificio singular de una nave industrial sale por mayoría tras pedirse su retirada por falta de informes. En ruegos y preguntas, el PSOE critica la externalización del punto limpio, pide información sobre la feria, la venta de patrimonio y temas de personal; el gobierno defiende su gestión.",
+  "fuente": "Acta oficial de la sesión (nº 14/2026, firmada el 16 de diciembre de 2026) y vídeo público del pleno en el canal de YouTube del Ayuntamiento",
+  "resumen_general": "Pleno ordinario de noviembre (de 20:00 a 21:16). Toma posesión una nueva concejala de Siempre Don Benito (Laura Morcillo Bravo) y se da cuenta de que María del Pilar Aparicio Ortiz deja ese grupo y pasa a concejala no adscrita. Se aprueban por unanimidad una modificación del catálogo de bienes protegidos, el nuevo reglamento de Protección Civil, un manifiesto por el 25N y los días de apertura comercial de 2027. La declaración de edificio singular de una nave industrial sale por mayoría, con la abstención de la concejala Casado Sarti, que había pedido retirarla por falta de informes. En ruegos y preguntas, el PSOE critica la externalización del punto limpio y pide información sobre la feria, la venta de patrimonio y temas de personal; el gobierno defiende su gestión.",
   "puntos": [
     {
       "n": 1,
       "titulo": "Aprobación de actas de sesiones anteriores",
       "categoria": "tramite",
-      "resumen": "Se aprueban las actas de la sesión ordinaria del 26 de octubre y de las sesiones extraordinarias anteriores.",
+      "resumen": "Se aprueban las actas de la sesión extraordinaria del 28 de septiembre, la ordinaria del 26 de octubre y la extraordinaria del 3 de noviembre de 2026.",
       "votacion": {
         "resultado": "aprobado",
         "tipo": "unanimidad",
@@ -22,14 +22,14 @@
       "n": 2,
       "titulo": "Conocimiento de resoluciones de alcaldía",
       "categoria": "tramite",
-      "resumen": "Punto informativo, sin debate.",
+      "resumen": "Punto informativo, sin debate: las resoluciones de Alcaldía recogidas en las Juntas de Gobierno Local del 23 y 30 de octubre y del 6 y 13 de noviembre.",
       "votacion": null
     },
     {
       "n": 3,
       "titulo": "Comunicaciones de presidencia",
       "categoria": "informativo",
-      "resumen": "Pésame por el fallecimiento de una trabajadora de la empresa municipal Agrimusa. Anuncio de actos: 3 de diciembre, Día Internacional de las Personas con Discapacidad con el Consejo Local de Discapacidad (lema 'Por una ciudad inclusiva'); 4 de diciembre, pasacalles a las 19:00 por la avenida de la Constitución y encendido del alumbrado navideño a las 19:30 en la Plaza de España.",
+      "resumen": "Pésame de toda la corporación por el fallecimiento de una trabajadora de la empresa municipal Agrimusa. Anuncio de actos: 3 de diciembre, Día Internacional de las Personas con Discapacidad, organizado con el Consejo Local de Personas con Discapacidad (lema 'Por una Ciudad Inclusiva'); 4 de diciembre, pasacalles a las 19:00 por la avenida de la Constitución y encendido del alumbrado navideño a las 19:30 en la Plaza de España.",
       "votacion": null
     },
     {
@@ -43,43 +43,43 @@
       "n": 5,
       "titulo": "Toma de posesión de Laura Morcillo Bravo",
       "categoria": "corporacion",
-      "resumen": "Tras recibir la credencial de la Junta Electoral Central ese mismo día, toma posesión como concejala Laura Morcillo Bravo, de la candidatura de Siempre Don Benito.",
+      "resumen": "Tras la renuncia de Eduardo María Dávila González, la vacante corresponde a Laura Morcillo Bravo, de la candidatura de Siempre Don Benito. La credencial de la Junta Electoral Central llegó esa misma mañana, así que toma posesión como concejala en este mismo pleno.",
       "votacion": null
     },
     {
       "n": 6,
       "titulo": "Salida de María Pilar Aparicio Ortiz del grupo Siempre Don Benito",
       "categoria": "corporacion",
-      "resumen": "Por escrito del 17 de noviembre, la concejala deja el grupo Siempre Don Benito, renuncia a sus delegaciones y a la aportación económica de grupo, y pasa a concejala no adscrita en el grupo mixto. No asistió al pleno por motivos laborales. Siempre Don Benito ha pedido revisar el acuerdo del 27 de julio de 2026 que creó el grupo mixto, por posible contradicción entre el reglamento orgánico municipal y el art. 73.3 de la Ley de Bases de Régimen Local; el expediente se enviará a los servicios jurídicos de la Diputación de Badajoz.",
+      "resumen": "Por escrito del 17 de noviembre, la concejala deja el grupo Siempre Don Benito, renuncia a las delegaciones que tenía y a la aportación económica de grupo, y pasa a concejala no adscrita en el grupo mixto. No asistió al pleno por motivos laborales. El grupo mixto se creó por acuerdo del pleno del 27 de julio de 2026, cuando se integró en él la concejala Casado Sarti. Siempre Don Benito ha pedido revisar ese acuerdo por una posible contradicción entre el reglamento orgánico municipal y el artículo 73.3 de la Ley de Bases de Régimen Local; el expediente se enviará a los servicios jurídicos de la Diputación de Badajoz.",
       "votacion": null
     },
     {
       "n": 7,
       "titulo": "Modificación puntual 1/2026 del Plan General: calle Arroyazo 14",
       "categoria": "urbanismo",
-      "resumen": "Aprobación inicial de la exclusión del catálogo de bienes protegidos (protección ambiental) del inmueble de la calle Arroyazo 14. Ya se había descatalogado la cubierta en una modificación anterior; ahora se incluye la fachada. Se abre información pública de al menos un mes y se suspenden licencias en la zona hasta 2 años. En comisión, el concejal Talavera Morón criticó que se tramitara en dos veces (doble coste) siendo un interés privado; el gobierno respondió que se tramitó según lo pidió el interesado en cada momento.",
+      "resumen": "Aprobación inicial de la exclusión del catálogo de bienes protegidos (protección ambiental) del inmueble de la calle Arroyazo 14. En una modificación anterior ya se había descatalogado la cubierta; ahora se incluye también la fachada. Se abre información pública de al menos un mes y se suspenden licencias en la zona durante un máximo de dos años. En comisión, el concejal Talavera Morón criticó que se tramitara en dos veces, con el doble de gastos, tratándose de un interés privado; la alcaldesa respondió que se tramitó según lo que pidió el interesado en cada momento.",
       "votacion": {
         "resultado": "aprobado",
         "tipo": "unanimidad",
-        "detalle": "El PSOE levantó su reserva de voto y votó a favor."
+        "detalle": "En comisión, PP y Siempre Don Benito a favor; PSOE y la concejala Casado Sarti, con reserva de voto. En el pleno, ambos levantaron la reserva y votaron a favor."
       }
     },
     {
       "n": 8,
       "titulo": "Declaración de edificio singular: nave en avenida de Madrid 71",
       "categoria": "urbanismo",
-      "resumen": "Nave industrial de 1987 dedicada a taller de maquinaria agrícola que quedó fuera de norma por el desarrollo del sector La Malva. La declaración la exime de los retranqueos de la norma zonal 6.1B para poder legalizarse. La concejala Casado Sarti pidió retirar el punto por falta de informes técnicos y jurídicos municipales; el técnico explicó que es la vía más rápida y que se ha usado en otros casos. La petición de retirada no prosperó.",
+      "resumen": "Nave industrial de la avenida de Madrid 71, con licencia de 1987, dedicada a taller de maquinaria agrícola, que quedó fuera de norma por el desarrollo del sector La Malva. La declaración de edificio singular la exime de los retranqueos de la norma zonal 6.1b para poder obtener la licencia. La concejala Casado Sarti pidió retirar el punto hasta que se incorporaran informes técnicos y jurídicos. El secretario enumeró la documentación enviada antes de la comisión, que incluía un informe técnico municipal favorable del 5 de noviembre; los demás portavoces dijeron haberla recibido y Casado Sarti mantuvo que no le había llegado ningún informe municipal. El arquitecto municipal explicó que es la vía más rápida y que ya se ha usado en otros casos. El punto no se retiró y se votó.",
       "votacion": {
         "resultado": "aprobado",
         "tipo": "mayoria",
-        "detalle": "En comisión: PP, Siempre Don Benito y PSOE a favor; Casado Sarti con reserva de voto. En el pleno: ningún voto en contra y una abstención."
+        "detalle": "En el pleno: PP, Siempre Don Benito y PSOE a favor; abstención de la concejala Casado Sarti. Ningún voto en contra."
       }
     },
     {
       "n": 9,
       "titulo": "Nuevo reglamento de la Agrupación Local de Protección Civil",
       "categoria": "seguridad",
-      "resumen": "Aprobación inicial del reglamento que regula organización y funcionamiento de Protección Civil, adaptado a la normativa autonómica y estatal; sustituye al de 2004. Iniciativa de la propia agrupación. Se añade al artículo 22 la figura de jefe de agrupación.",
+      "resumen": "Aprobación inicial del reglamento que regula la organización y el funcionamiento de la Agrupación Local de Protección Civil, adaptado a la normativa autonómica y estatal; sustituye al de 2004. La iniciativa partió de la propia agrupación. A petición de su coordinadora, y con el acuerdo de todos los grupos, se añade al artículo 22 la figura de jefe de agrupación.",
       "votacion": {
         "resultado": "aprobado",
         "tipo": "unanimidad",
@@ -90,7 +90,7 @@
       "n": 10,
       "titulo": "Urgente: manifiesto institucional del 25N",
       "categoria": "igualdad",
-      "resumen": "El PSOE propone un manifiesto por el Día Internacional de la Eliminación de la Violencia contra las Mujeres (formas de violencia, coeducación, papel del feminismo). Queda suscrito por todos los portavoces. Un concejal añade que la violencia debe combatirse 'venga de quien venga'.",
+      "resumen": "El PSOE (Gómez Parejo) presenta como urgente un manifiesto por el Día Internacional de la Eliminación de la Violencia contra las Mujeres (formas de violencia, coeducación, papel del feminismo), con un texto de consenso firmado por todos los portavoces. La concejala Sánchez Rodríguez (Siempre Don Benito) recuerda que el 25N el Ayuntamiento leyó el manifiesto enviado por la Junta. La concejala Casado Sarti añade que hay que proteger a cualquier persona frente a la violencia, 'independientemente de su género'.",
       "votacion": {
         "resultado": "aprobado",
         "tipo": "unanimidad",
@@ -101,90 +101,101 @@
       "n": 11,
       "titulo": "Urgente: manifiesto por el Día de la Discapacidad",
       "categoria": "servicios_sociales",
-      "resumen": "El gobierno informa de que el manifiesto lo está elaborando el Consejo Local de Discapacidad y aún no está listo; se pasará a los portavoces y, en su caso, al pleno de diciembre.",
+      "resumen": "La concejala Sánchez Rodríguez (Siempre Don Benito) informa de que el manifiesto lo está redactando el Consejo Local de Personas con Discapacidad y aún no está terminado. No se vota: se pasará a los portavoces y se llevará al siguiente pleno.",
       "votacion": null
     },
     {
       "n": 12,
       "titulo": "Urgente: días de apertura comercial 2027",
       "categoria": "comercio",
-      "resumen": "A propuesta de la asociación de comercio y APYME: lunes de Pascua (29 de marzo) y 26 de diciembre de 2027. Urgente porque la Junta lo pide antes del 14 de diciembre.",
+      "resumen": "Lo presenta como urgente la concejala Pozo Beltrán porque la Junta de Extremadura pide los días antes del 14 de diciembre. Se aprueban las propuestas coincidentes de la Asociación de Comercio de Don Benito y de APYME Vegas Altas-La Serena: lunes 29 de marzo (Lunes de Pascua) y domingo 26 de diciembre de 2027.",
       "votacion": {
         "resultado": "aprobado",
         "tipo": "unanimidad",
-        "detalle": null
+        "detalle": "Urgencia y fechas aprobadas por unanimidad."
       }
     }
   ],
   "ruegos_y_preguntas": [
     {
-      "quien": "Casado Sarti",
+      "quien": "Casado Sarti (grupo mixto)",
       "tema": "Empresa municipal",
-      "texto": "Pide una junta general ordinaria para conocer la situación de la empresa municipal Agrimusa. Respuesta del gobierno: se convocará cuando haya tiempo."
+      "texto": "Pide que se celebre cuanto antes una junta general ordinaria de Agrimusa para informar a los concejales de la situación de la empresa municipal. Respuesta del gobierno: se convocará en cuanto haya tiempo."
     },
     {
-      "quien": "PSOE (Gómez)",
+      "quien": "PSOE (Gómez Parejo)",
       "tema": "25N",
-      "texto": "Pide el minuto de silencio que, según dice, se guarda cada noviembre por acuerdo plenario. Se guardó."
+      "texto": "Pide el minuto de silencio por las víctimas de violencia de género que, como otros años, guarda el pleno en noviembre. Se guardó."
     },
     {
-      "quien": "PSOE (Gómez)",
+      "quien": "PSOE (Gómez Parejo)",
       "tema": "Feria",
-      "texto": "Reclama la comisión informativa sobre los gastos de la feria, pedida hace más de dos meses (contrato citado: 300.000 € + IVA)."
+      "texto": "Reclama de nuevo la comisión informativa sobre los gastos de la feria, pedida hace más de dos meses; dice que el gobierno había adelantado que la feria costaba 300.000 € más IVA. Respuesta del gobierno: recuerda que en el mandato anterior, con el PSOE, no se celebró ninguna comisión de festejos."
     },
     {
-      "quien": "PSOE (Gómez)",
+      "quien": "PSOE (Gómez Parejo)",
       "tema": "Transparencia",
-      "texto": "Reitera peticiones sin respuesta: expediente de fondos Next Generation para el comercio, actas de los consejos de la empresa municipal y documentación de la obra de la piscina. Avisa de posibles acciones judiciales, recordando una sentencia de julio."
+      "texto": "Reitera peticiones sin respuesta: el expediente de los fondos Next Generation para el comercio, las actas de los consejos de Agrimusa y la documentación de la obra de la piscina. Sobre esta última, avisa de posibles acciones judiciales y recuerda una sentencia de julio. Respuesta de la alcaldesa: la documentación de la piscina se les facilitó el 20 de noviembre."
     },
     {
-      "quien": "PSOE (Gómez)",
+      "quien": "PSOE (Gómez Parejo)",
       "tema": "Inversiones",
-      "texto": "Pide detallar el paquete de inversiones anunciado por la alcaldesa en septiembre."
+      "texto": "Pide detallar el paquete de inversiones que anunció la alcaldesa en septiembre. Respuesta del gobierno: muchas de esas inversiones están en licitación."
     },
     {
-      "quien": "PSOE (Gómez)",
+      "quien": "PSOE (Gómez Parejo)",
       "tema": "Subvenciones",
-      "texto": "Pregunta por qué no se pidieron las subvenciones del plan de dinamización deportiva de la Diputación. Respuesta del gobierno: el máximo eran 1.800 €, frente a 150.000 € concedidos por la Junta ese mismo día."
+      "texto": "Pregunta por qué no se pidieron las subvenciones del plan de dinamización deportiva de la Diputación y si se ha perdido alguna otra. Respuesta del gobierno: el máximo eran 1.800 €, frente a unos 150.000 € que la Junta comunicó ese mismo día."
     },
     {
-      "quien": "PSOE (Gómez)",
+      "quien": "PSOE (Gómez Parejo)",
       "tema": "Arbolado",
-      "texto": "Pregunta si se talarán árboles en la plazoleta de la calle Francisco Valdés por la reforma."
+      "texto": "Pregunta, a petición de unos vecinos, si se talarán árboles en la plazoleta conocida como 'La Pera', en la calle Francisco Valdés, con su reforma. No consta respuesta en el pleno."
     },
     {
-      "quien": "PSOE (Gómez)",
+      "quien": "PSOE (Gómez Parejo)",
       "tema": "Actos",
-      "texto": "Pide que las invitaciones a actos institucionales lleguen con más antelación (la del 3 de diciembre llegó con menos de 72 horas)."
+      "texto": "Pide que las invitaciones a actos institucionales lleguen con más antelación: la del 3 de diciembre llegó con menos de 72 horas."
     },
     {
-      "quien": "PSOE (Tomillo)",
+      "quien": "PSOE (Tomillo Ramos)",
       "tema": "Punto limpio",
-      "texto": "Critica la externalización del punto limpio a una empresa de Almendralejo como 'privatización' y pérdida de empleo público. Respuesta del gobierno: no es privatización porque el ayuntamiento sigue siendo titular, ahora abre los domingos, ningún trabajador ha sido despedido y la empresa tiene fin social (inserción de personas con discapacidad)."
+      "texto": "Critica que la gestión del punto limpio, adjudicada por resolución de Alcaldía del 29 de septiembre, pase a una empresa de fuera de Don Benito: lo llama 'privatización' y dice que se pierde empleo público. Pide los datos que demuestren que es más barato. Respuesta del gobierno: es una 'externalización', el Ayuntamiento sigue siendo el titular; ahora abrirá los domingos; ningún trabajador municipal ha sido despedido y vuelven a sus puestos de origen; la empresa, Minusbarros, tiene como fin la inserción laboral de personas con discapacidad y gestiona otros puntos limpios de Extremadura."
     },
     {
-      "quien": "PSOE (Tomillo)",
+      "quien": "PSOE (Tomillo Ramos)",
       "tema": "Patrimonio",
-      "texto": "Pregunta si se va a vender el antiguo almacén municipal. Respuesta: el gobierno defiende que comprar y vender es normal y acusa al anterior de comprar inmuebles sin uso claro; no responde sí o no."
+      "texto": "Recuerda la venta de las fincas 'La Serrezuela' y 'La Sierrecilla' y pregunta si se va a vender el antiguo almacén municipal. Respuesta del gobierno: todos los gobiernos compran y venden patrimonio según lo consideran oportuno, y el anterior compró inmuebles sin un uso claro. No responde sí o no sobre el almacén."
     },
     {
-      "quien": "PSOE (Tomillo)",
+      "quien": "PSOE (Tomillo Ramos)",
       "tema": "Contenedores",
-      "texto": "Pide acelerar la licitación de contenedores de ropa y aceite, retirados de la calle, por las quejas vecinales."
+      "texto": "Pide acelerar la licitación de los contenedores de ropa, calzado y aceite doméstico, retirados de la calle, por las quejas vecinales. Explica que el expediente se aprobó el 30 de septiembre, que las ofertas se cerraron el 27 de octubre y que el servicio lo prestará un centro especial de empleo. No consta respuesta en el pleno."
     },
     {
-      "quien": "PSOE (Tomillo)",
+      "quien": "PSOE (Tomillo Ramos)",
       "tema": "Universidad Popular",
-      "texto": "Pregunta cómo se seleccionó a la monitora del taller de crochet y macramé. Respuesta: es un taller por proyecto, no un curso propio, y no sigue esa normativa."
+      "texto": "Pregunta cómo se seleccionó a quien impartió el taller de crochet, punto y macramé. Respuesta de la alcaldesa: es un taller, no un curso de la Universidad Popular, así que no se le aplica su normativa."
     },
     {
-      "quien": "PSOE (Tomillo)",
+      "quien": "PSOE (Tomillo Ramos)",
       "tema": "Personal",
-      "texto": "Pregunta por un conserje readmitido tras una excedencia, por un informe jurídico externo y su coste, y por si se pagarán al año siguiente las horas extra de final de año. Respuesta: la asesoría externa se debe a la baja del asesor jurídico; la partida de productividad se recortó 70.000 € y se llevará a pleno para pagar; el informe trimestral recoge 16 millones disponibles."
+      "texto": "Pregunta por un conserje readmitido tras una excedencia, por qué se pidió un informe jurídico externo y cuánto costó, y si las horas extra y productividades de final de año se pagarán el año siguiente. Respuesta del gobierno: la asesoría externa se debe a la baja por enfermedad del funcionario de la asesoría jurídica; la partida de productividades se recortó 70.000 € este año y se cubrirá a través de los presupuestos; según el último informe trimestral hay 16 millones disponibles, y los trabajadores cobrarán."
+    },
+    {
+      "quien": "PSOE (Tomillo Ramos)",
+      "tema": "Personal",
+      "texto": "Recuerda las quejas del PSOE sobre la gestión de personal desde 2023 y que tres miembros de Siempre Don Benito que han dejado el grupo también la han criticado."
+    },
+    {
+      "quien": "PSOE (Tomillo Ramos)",
+      "tema": "Servicios sociales",
+      "texto": "Critica a la concejala de Servicios Sociales por llegar al pleno sin el manifiesto del 25N ni el del Día de la Discapacidad, que se suelen aprobar cada noviembre."
     }
   ],
   "momentos_destacados": [
-    "Tensión en el turno de réplica: una concejala de Siempre Don Benito cita los resultados electorales del día anterior contra el PSOE y felicita al PP.",
-    "Debate sobre el reparto del tiempo de intervención (25 minutos por grupo)."
-  ]
+    "En el turno de réplica, dos ediles de Siempre Don Benito (Adámez Segovia y Sánchez Rodríguez) mencionan los resultados de las elecciones generales del día anterior contra el PSOE, y Sánchez Rodríguez felicita al PP.",
+    "La alcaldesa da la bienvenida a la nueva concejala y le desea que los próximos plenos tengan 'un mejor ambiente', con menos confrontación."
+  ],
+  "estado_revision": "revisado"
 }

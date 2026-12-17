@@ -32,7 +32,7 @@ El que había era **de 2004**. Desde entonces han cambiado las leyes de Protecci
 Dos detalles interesantes de cómo se aprobó:
 
 - **La idea partió de la propia agrupación**, no del Ayuntamiento. Fueron los voluntarios quienes pidieron actualizarlo.
-- Durante su tramitación se añadió al artículo 22 la figura del **jefe de agrupación**, la persona que coordina a los voluntarios.
+- A petición de la coordinadora de la agrupación, y con el acuerdo de todos los grupos, se añadió al artículo 22 la figura del **jefe de agrupación**, la persona que coordina a los voluntarios.
 
 ## ¿Ya está en vigor?
 

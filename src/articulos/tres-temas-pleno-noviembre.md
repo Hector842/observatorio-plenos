@@ -14,7 +14,7 @@ El pleno del 30 de noviembre trató **doce puntos** y **trece preguntas** de la 
 
 **Qué pasó:** el pleno aprobó, **por unanimidad**, que los comercios puedan abrir dos festivos en 2027: el **lunes 29 de marzo** (Lunes de Pascua) y el **domingo 26 de diciembre**.
 
-**Quién lo propuso:** la asociación de comercio de Don Benito y APYME.
+**Quién lo propuso:** la Asociación de Comercio de Don Benito y APYME Vegas Altas-La Serena.
 
 **Por qué te afecta:** son dos días en que podrás ir de compras sin salir del pueblo. Y si trabajas en una tienda, puede que te toque trabajar.
 
@@ -22,24 +22,26 @@ El pleno del 30 de noviembre trató **doce puntos** y **trece preguntas** de la 
 
 ## 2. El punto limpio cambia de manos ♻️
 
-**Qué pasó:** en el turno de ruegos y preguntas, el PSOE criticó que la gestión del punto limpio haya pasado a **una empresa de Almendralejo**.
+**Qué pasó:** en el turno de ruegos y preguntas, el PSOE criticó que la gestión del punto limpio haya pasado a **una empresa**, Minusbarros.
 
 **Las dos versiones:**
 
 - **PSOE:** es una "privatización" y se pierde empleo público.
 - **Gobierno:** no es privatizar porque el Ayuntamiento sigue siendo el titular; ahora **abre los domingos**, no se ha despedido a nadie y la empresa tiene fin social (da trabajo a personas con discapacidad).
 
-**Por qué te afecta:** si llevas muebles, escombros o aparatos viejos al punto limpio, según el gobierno ahora también puedes ir el domingo.
+**Por qué te afecta:** si llevas muebles, escombros o aparatos viejos al punto limpio, según el gobierno abrirá también los domingos.
 
 👉 [Las dos versiones, al detalle](#/articulo/punto-limpio-don-benito).
 
 ## 3. ¿Dónde están los contenedores de ropa y aceite? 👕
 
-**Qué pasó:** el PSOE pidió **acelerar la licitación** de los contenedores de **ropa usada** y de **aceite de cocina**, que se han retirado de la calle. Según dijo, hay **quejas de vecinos** por no tenerlos.
+**Qué pasó:** el PSOE pidió **acelerar la licitación** de los contenedores de **ropa, calzado** y **aceite de cocina**, que desaparecieron de la calle al caducar el contrato anterior. Según dijo, hay **quejas de vecinos** por no tenerlos.
+
+**En qué punto está:** según explicó el PSOE en el pleno, el Ayuntamiento aprobó el nuevo contrato el 30 de septiembre, el plazo para presentar ofertas acabó el 27 de octubre y el 20 de noviembre se constituyó la mesa que abre las ofertas. El servicio lo prestará un **centro especial de empleo**, una empresa que da trabajo a personas con discapacidad.
 
 **Qué es una licitación:** cuando el Ayuntamiento necesita que una empresa preste un servicio, tiene que sacarlo a concurso público para que se presenten varias y elegir según unas reglas. Eso es licitar. Mientras el concurso no se resuelve, el servicio puede quedarse parado.
 
-**Qué respondió el gobierno:** en el pleno no se recogió una respuesta concreta a esta petición. Ni fecha ni plazo.
+**Qué respondió el gobierno:** en el pleno no respondió a esta petición. No se dio fecha para que vuelvan los contenedores.
 
 **Por qué te afecta:** si sueles reciclar la ropa o el aceite, de momento no tienes dónde echarlo en la calle. Un consejo: **el aceite usado nunca por el fregadero**, que atasca las tuberías y contamina mucho el agua. Guárdalo en una botella hasta que vuelvan los contenedores, o llévalo al punto limpio.
 

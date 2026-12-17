@@ -18,7 +18,7 @@ Por eso, cada año, el Ayuntamiento tiene que decirle a la Junta qué días elig
 
 ## ¿Quién eligió estos días?
 
-No los eligió el Ayuntamiento por su cuenta. La propuesta llegó de los propios comerciantes: de la **asociación de comercio** de Don Benito y de **APYME**, la asociación de pequeñas y medianas empresas. El pleno se limitó a aprobarla.
+No los eligió el Ayuntamiento por su cuenta. La propuesta llegó de los propios comerciantes: de la **Asociación de Comercio de Don Benito** y de **APYME Vegas Altas-La Serena**, la asociación de pequeñas y medianas empresas de la comarca. Las dos presentaron las mismas fechas, y el pleno las aprobó.
 
 ## ¿Por qué estos dos días?
 
@@ -45,6 +45,6 @@ La prisa venía del plazo de la Junta: esperar al siguiente pleno ordinario habr
 |---|---|
 | **Qué** | Días en que los comercios pueden abrir en festivo |
 | **Cuándo** | 29 de marzo y 26 de diciembre de 2027 |
-| **Quién lo propuso** | Asociación de comercio y APYME |
+| **Quién lo propuso** | Asociación de Comercio de Don Benito y APYME Vegas Altas-La Serena |
 | **Votación** | Aprobado por unanimidad |
 | **Dónde se decidió** | [Pleno del 30 de noviembre de 2026](#/pleno/2026-11-30-ordinario), punto 12 |

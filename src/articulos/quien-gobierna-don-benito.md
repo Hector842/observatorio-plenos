@@ -48,10 +48,11 @@ Esto se llama **alcaldía alterna** o rotatoria. No es raro en España: se usa c
 
 ## ¿Y ahora qué?
 
-Desde 2023, la composición del pleno ha cambiado: **dos concejalas han dejado el grupo de Siempre Don Benito**.
+Desde 2023, la composición del pleno ha cambiado: **varios concejales han dejado el grupo de Siempre Don Benito**. Según recordó el PSOE en el pleno de noviembre de 2026, de sus siete miembros iniciales, tres lo han abandonado.
 
-- **Violeta Casado**, en mayo de 2026.
+- **Violeta Casado Sarti**, en mayo de 2026. Desde julio de 2026 está en el grupo mixto.
 - **María Pilar Aparicio**, en noviembre de 2026, que pasó al grupo mixto como concejala no adscrita. Lo contamos en el [resumen del pleno de noviembre](#/pleno/2026-11-30-ordinario).
+- En ese mismo pleno tomó posesión **Laura Morcillo Bravo**, de la lista de Siempre Don Benito, para cubrir una vacante.
 
 Cuando un concejal deja su grupo, **sigue siendo concejal**: el acta es suya, no del partido. Lo que cambia es con quién vota y qué recursos tiene su grupo.
 
