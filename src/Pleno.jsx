@@ -73,8 +73,15 @@ export default function Pleno({ id }) {
             Ver el vídeo completo
           </a>
         )}
+        {pleno.acta && <p className="sello-acta">✓ Contrastado con el acta oficial del Ayuntamiento</p>}
       </header>
 
+      {!pleno.acta && (
+        <div className="aviso">
+          <strong>Resumen hecho a partir del vídeo del pleno.</strong> Lo revisaremos y actualizaremos cuando el
+          Ayuntamiento publique el acta oficial de la sesión, que suele tardar unas semanas.
+        </div>
+      )}
 
       <section>
         <h2 className="seccion-titulo">Resumen</h2>
