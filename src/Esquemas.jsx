@@ -156,7 +156,7 @@ export function SueldosAlcaldia() {
         { etiqueta: 'Villanueva de la Serena', valor: 58716, texto: '58.716 €' },
         { etiqueta: 'Don Benito', valor: 38200, texto: '38.200 €', destacar: true },
       ]}
-      pie="Don Benito: sueldo aprobado en julio de 2025. Resto de ciudades: datos de 2024 del Ministerio de Hacienda (ISPA)."
+      pie="Don Benito: sueldo aprobado en julio de 2025. Resto de ciudades: datos de 2024 del Ministerio para la Transformación Digital y de la Función Pública (ISPA, lo cobrado en 2024)."
     />
   )
 }
@@ -165,7 +165,7 @@ export function TiposDedicacion() {
   const tipos = [
     { icono: '💼', titulo: 'Dedicación exclusiva', cifra: '37.500 €', texto: 'Al año. Trabajan solo para el Ayuntamiento, a jornada completa.' },
     { icono: '🕐', titulo: 'Dedicación parcial', cifra: '22.500 €', texto: 'Al año. Compaginan el cargo con otro trabajo.' },
-    { icono: '🪑', titulo: 'Sin dedicación', cifra: 'Por asistencia', texto: 'Sin sueldo fijo: cobran una cantidad por cada pleno o comisión a la que van.' },
+    { icono: '🪑', titulo: 'Sin dedicación', cifra: '250 € por pleno', texto: 'Sin sueldo fijo: cobran por cada reunión a la que van (pleno, Junta de Gobierno, comisiones).' },
   ]
   return (
     <div className="grafico">
