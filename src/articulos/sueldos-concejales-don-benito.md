@@ -1,5 +1,5 @@
 ---
-titulo: ¿Cuánto cobra un concejal de Don Benito?
+titulo: ¿Cuánto cobran la alcaldesa y los concejales de Don Benito?
 seccion: actualidad
 icono: 💶
 borrador: si
