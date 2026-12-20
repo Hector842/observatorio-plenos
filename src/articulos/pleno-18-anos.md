@@ -2,7 +2,6 @@
 titulo: 5 cosas que ha votado el pleno y te tocan si tienes 18 años
 seccion: plenos
 icono: 🎓
-borrador: si
 fecha: 2026-12-15
 resumen: Trabajo, vivienda, idiomas, tiendas y tu primer voto. Hemos repasado los plenos de diciembre de 2025 a noviembre de 2026 y esto es lo que te afecta si acabas de cumplir los 18.
 ---
