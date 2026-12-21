@@ -11,7 +11,7 @@ Se acaba 2026 y hemos repasado lo que ha votado el pleno de Don Benito durante e
 
 ## 1. Febrero: el presupuesto más alto de su historia 💶
 
-**Qué se aprobó:** el presupuesto municipal para 2026, de **47,9 millones de euros**, el más alto que ha tenido el Ayuntamiento.
+**Qué se aprobó:** el presupuesto municipal para 2026, de **47,9 millones de euros**: según el Ayuntamiento, el más alto de su historia.
 
 **En qué se gasta:** casi **9 millones** van a inversiones. Entre ellas:
 
