@@ -1,0 +1,66 @@
+.pc { --negro: #121212; --blanco: #fbfaf7; --gris: #5c5c5c; --mostaza: #f2c230; --mostaza-suave: #fbeeb8; --linea: #e6e2d8;
+  background: var(--blanco); color: var(--negro); min-height: 100vh; font-family: 'Inter', system-ui, sans-serif; font-size: 17px; line-height: 1.55; }
+.pc a { color: inherit; text-decoration: none; }
+.pc-ancho { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.pc-cabecera-fila { display: flex; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; gap: 16px; }
+.pc-marca { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: .95; letter-spacing: -.03em; }
+.pc-marca span { color: var(--mostaza); }
+.pc-nav { display: flex; gap: 6px; }
+.pc-nav a { padding: 8px 14px; border-radius: 999px; font-weight: 600; font-size: 15px; border: 1.5px solid var(--negro); }
+.pc-nav a:hover { background: var(--negro); color: var(--blanco); }
+
+.pc-hero { padding-top: 36px; padding-bottom: 48px; }
+.pc-hero h1 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(40px, 7.4vw, 84px); line-height: 1; letter-spacing: -.035em; margin: 0 0 22px; max-width: 15ch; }
+.pc-hero mark { background: linear-gradient(transparent 58%, var(--mostaza) 58%, var(--mostaza) 92%, transparent 92%); color: inherit; padding: 0 .06em; }
+.pc-hero-texto { font-size: 20px; color: var(--gris); max-width: 46ch; margin: 0 0 30px; }
+.pc-preguntas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pc-preguntas a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 20px; background: #fff; border: 1.5px solid var(--negro); border-radius: 16px; font-weight: 700; font-size: 18px; line-height: 1.25; box-shadow: 4px 4px 0 var(--negro); transition: transform .12s, box-shadow .12s; }
+.pc-preguntas a:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--negro); background: var(--mostaza-suave); }
+.pc-preguntas span { font-size: 22px; }
+
+.pc .pc-pleno { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: center; background: var(--negro); color: var(--blanco); border-radius: 26px; padding: 34px; }
+.pc-chip { display: inline-block; background: var(--mostaza); color: var(--negro); font-weight: 700; font-size: 13px; padding: 5px 12px; border-radius: 999px; }
+.pc-pleno h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 42px); line-height: 1.05; letter-spacing: -.02em; margin: 16px 0 10px; }
+.pc-pleno p { color: #cfcfcf; margin: 0 0 22px; }
+.pc-boton { display: inline-block; background: var(--blanco); color: var(--negro); font-weight: 700; padding: 12px 20px; border-radius: 999px; }
+.pc-puntos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; justify-items: center; }
+.pc-puntos span { width: 100%; max-width: 92px; aspect-ratio: 1; border-radius: 50%; border: 3px solid #555; }
+.pc-puntos span.lleno { background: var(--mostaza); border-color: var(--mostaza); }
+
+.pc-bloque { padding-top: 56px; padding-bottom: 20px; }
+.pc-bloque-cabecera h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 32px; letter-spacing: -.02em; margin: 0 0 18px; }
+.pc-rejilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.pc-tarjeta { display: flex; flex-direction: column; padding: 22px; border-radius: 18px; min-height: 200px; border: 1.5px solid var(--linea); background: #fff; transition: border-color .12s; }
+.pc-tarjeta:hover { border-color: var(--negro); }
+.pc-sec-plenos { background: var(--mostaza-suave); border-color: transparent; }
+.pc-tarjeta-sec { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.pc-tarjeta h3 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -.01em; margin: 12px 0 0; flex: 1; }
+.pc-tarjeta-pie { font-size: 13px; color: var(--gris); margin-top: 16px; }
+
+.pc-redes { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin: 44px 0 0; padding: 28px 30px; border-radius: 22px; background: var(--mostaza); }
+.pc-redes h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 28px; margin: 0 0 4px; letter-spacing: -.02em; }
+.pc-redes p { margin: 0; }
+.pc-usuario { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; text-align: right; }
+.pc-usuario span { display: block; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 13px; }
+.pc-pie { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 36px; padding-bottom: 40px; color: var(--gris); font-size: 14px; }
+.pc-pie p { margin: 0; max-width: 60ch; }
+.pc-pie nav { display: flex; gap: 18px; font-weight: 600; color: var(--negro); }
+
+@media (max-width: 820px) {
+  .pc-nav a { padding: 6px 10px; font-size: 13px; }
+  .pc-nav a:nth-child(2) { display: none; }
+  .pc-hero { padding-top: 16px; padding-bottom: 36px; }
+  .pc-hero-texto { font-size: 18px; }
+  .pc-preguntas { grid-template-columns: 1fr; }
+  .pc-preguntas a { font-size: 17px; padding: 16px 18px; }
+  .pc .pc-pleno { grid-template-columns: 1fr; padding: 26px 22px; gap: 22px; }
+  .pc-puntos { grid-template-columns: repeat(6, 1fr); gap: 8px; order: -1; }
+  .pc-puntos span { border-width: 2px; }
+  .pc-bloque { padding-top: 44px; }
+  .pc-bloque-cabecera h2 { font-size: 26px; }
+  .pc-rejilla { grid-template-columns: 1fr; gap: 10px; }
+  .pc-tarjeta { min-height: 0; padding: 18px; }
+  .pc-tarjeta h3 { font-size: 20px; }
+  .pc-redes { padding: 22px; }
+  .pc-usuario { text-align: left; }
+}

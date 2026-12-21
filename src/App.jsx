@@ -5,6 +5,9 @@ import Pleno from './Pleno.jsx'
 import Seccion from './Seccion.jsx'
 import Articulo from './Articulo.jsx'
 import AcercaDe from './AcercaDe.jsx'
+import PropuestaA from './propuestas/PropuestaA.jsx'
+import PropuestaB from './propuestas/PropuestaB.jsx'
+import PropuestaC from './propuestas/PropuestaC.jsx'
 import { NOMBRE, PIE, SECCIONES, CONTACTO } from './config.js'
 
 // Navegación con "#": #/ portada, #/plenos, #/pleno/<id>, #/explica, #/actualidad, #/articulo/<nombre>, #/acerca
@@ -29,6 +32,13 @@ export default function App() {
   useEffect(() => {
     if (!ruta.startsWith('/pleno/') && !ruta.startsWith('/articulo/')) document.title = NOMBRE
   }, [ruta])
+
+  // Propuestas de portada nueva (solo para enseñarlas, no salen en el menú): #/propuesta/a, b o c
+  const PROPUESTAS = { '/propuesta/a': PropuestaA, '/propuesta/b': PropuestaB, '/propuesta/c': PropuestaC }
+  if (PROPUESTAS[ruta]) {
+    const Propuesta = PROPUESTAS[ruta]
+    return <Propuesta />
+  }
 
   let pagina
   const seccion = SECCIONES.find((s) => s.ruta === ruta && s.id !== 'plenos')
