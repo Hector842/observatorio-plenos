@@ -11,7 +11,7 @@ const PREGUNTAS = [
 ]
 
 export default function PropuestaC() {
-  useFuentes('family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;600;700;800')
+  useFuentes('family=Schibsted+Grotesk:wght@700;800;900&family=Inter:wght@400;600;700;800')
   const { ultimo, articulos, cifras } = useDatosPortada()
   const recientes = articulos.slice(0, 6)
 
