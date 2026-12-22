@@ -8,6 +8,8 @@ import AcercaDe from './AcercaDe.jsx'
 import PropuestaA from './propuestas/PropuestaA.jsx'
 import PropuestaB from './propuestas/PropuestaB.jsx'
 import PropuestaC from './propuestas/PropuestaC.jsx'
+import PropuestaD from './propuestas/PropuestaD.jsx'
+import PropuestaE from './propuestas/PropuestaE.jsx'
 import { NOMBRE, PIE, SECCIONES, CONTACTO } from './config.js'
 
 // Navegación con "#": #/ portada, #/plenos, #/pleno/<id>, #/explica, #/actualidad, #/articulo/<nombre>, #/acerca
@@ -33,8 +35,8 @@ export default function App() {
     if (!ruta.startsWith('/pleno/') && !ruta.startsWith('/articulo/')) document.title = NOMBRE
   }, [ruta])
 
-  // Propuestas de portada nueva (solo para enseñarlas, no salen en el menú): #/propuesta/a, b o c
-  const PROPUESTAS = { '/propuesta/a': PropuestaA, '/propuesta/b': PropuestaB, '/propuesta/c': PropuestaC }
+  // Propuestas de portada nueva (solo para enseñarlas, no salen en el menú): #/propuesta/a, b, c, d o e
+  const PROPUESTAS = { '/propuesta/a': PropuestaA, '/propuesta/b': PropuestaB, '/propuesta/c': PropuestaC, '/propuesta/d': PropuestaD, '/propuesta/e': PropuestaE }
   if (PROPUESTAS[ruta]) {
     const Propuesta = PROPUESTAS[ruta]
     return <Propuesta />

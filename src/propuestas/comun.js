@@ -53,3 +53,20 @@ export function useFuentes(familias) {
     return () => link.remove()
   }, [familias])
 }
+
+// El dato que resume cada artículo (sale grande en las propuestas D y E). Todos salen del propio artículo.
+export const DATOS = {
+  'quien-gobierna-don-benito': ['11', 'concejales hacen falta para gobernar'],
+  'sueldos-concejales-don-benito': ['38.200 €', 'al año cobra la alcaldesa'],
+  'pleno-18-anos': ['5', 'cosas que te tocan si tienes 18 años'],
+  'tres-temas-pleno-noviembre': ['3', 'temas del pleno que más notarás'],
+  'punto-limpio-don-benito': ['2', 'versiones, tal como se dijeron'],
+  'festivos-comercio-2027': ['2', 'festivos con tiendas abiertas en 2027'],
+  'proteccion-civil-reglamento': ['2004', 'era el año del reglamento anterior'],
+  'entrevista-cope': ['COPE', 'me entrevistaron en la radio'],
+  'que-es-un-pleno': ['21', 'concejales votan en cada pleno'],
+  'como-se-reparten-los-escanos': ['3', 'pasos para repartir concejales'],
+  'como-funciona-una-investidura': ['48 h', 'entre la 1ª y la 2ª votación'],
+  'don-benito-2026-cinco-decisiones': ['5', 'decisiones que marcaron 2026'],
+}
+export const dato = (a) => DATOS[a.slug] ?? [String(a.minutos), 'minutos de lectura']
