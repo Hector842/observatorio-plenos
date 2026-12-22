@@ -72,15 +72,9 @@ export default function AcercaDe({ ancla }) {
 
         <h2 id="colaborar">Colaboraciones</h2>
         <p>
-          Si tienes un comercio, una empresa o una asociación y te gustaría colaborar con {NOMBRE}, escríbeme
-          {CONTACTO ? <> a <a href={`mailto:${CONTACTO}?subject=Colaboración`}><strong>{CONTACTO}</strong></a></> : null} y
-          lo hablamos. Para que el proyecto siga siendo independiente, hay tres cosas que no cambian:
+          ¿Tienes un comercio, una empresa o una asociación y te gustaría colaborar con {NOMBRE}?
+          {CONTACTO ? <> Escríbeme a <a href={`mailto:${CONTACTO}?subject=Colaboración`}><strong>{CONTACTO}</strong></a>.</> : null}
         </p>
-        <ul>
-          <li>Nadie que colabore decide ni revisa lo que cuento.</li>
-          <li>No acepto colaboraciones de partidos políticos, de instituciones públicas ni de empresas que trabajan para el Ayuntamiento.</li>
-          <li>Cualquier colaboración aparece señalada como tal, para que se vea claro.</li>
-        </ul>
 
         <h2>Síguelo y escríbeme</h2>
         <p>
