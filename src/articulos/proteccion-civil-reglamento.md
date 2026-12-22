@@ -4,6 +4,8 @@ seccion: actualidad
 icono: 🦺
 fecha: 2026-12-12
 resumen: El pleno aprobó el nuevo reglamento de la agrupación de voluntarios, que sustituye al de 2004. Te explico qué es Protección Civil, qué cambia y qué pasos quedan.
+dato: 2004
+dato_texto: era el año del reglamento anterior
 ---
 
 Los ves en las cabalgatas, en la feria, en las carreras populares o cuando hay una tormenta fuerte. Llevan chaleco naranja y casi nadie sabe que **son voluntarios**. Son la **Agrupación Local de Voluntarios de Protección Civil** de Don Benito, y el 30 de noviembre el pleno aprobó, **por unanimidad**, su nuevo reglamento.

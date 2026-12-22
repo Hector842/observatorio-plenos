@@ -4,6 +4,8 @@ seccion: plenos
 icono: 🎓
 fecha: 2026-12-15
 resumen: Trabajo, vivienda, idiomas, tiendas y tu primer voto. Hemos repasado los plenos de diciembre de 2025 a noviembre de 2026 y esto es lo que te afecta si acabas de cumplir los 18.
+dato: 5
+dato_texto: cosas que te tocan si tienes 18 años
 ---
 
 Cuando se habla del Ayuntamiento, parece que todo va de obras, tasas y papeleo. Pero entre tanto trámite hay decisiones que tocan de lleno a la gente joven. Hemos repasado los plenos del último año (de **diciembre de 2025 a noviembre de 2026**) y estas son las cinco que más te afectan si tienes 18 años.

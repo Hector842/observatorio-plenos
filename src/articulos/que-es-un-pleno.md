@@ -4,6 +4,8 @@ seccion: explica
 icono: 🏛️
 fecha: 2026-12-02
 resumen: Es la reunión donde se decide lo importante de tu ciudad. Quién está, qué se vota y cómo se vota, en cinco minutos.
+dato: 21
+dato_texto: concejales votan en cada pleno
 ---
 
 El **pleno** es la reunión de todos los concejales del Ayuntamiento, presidida por el alcalde o la alcaldesa. Es el órgano que aprueba lo importante: los **presupuestos**, las **ordenanzas** (las normas del municipio, como las tasas o las terrazas), los cambios urbanísticos y muchos acuerdos más.

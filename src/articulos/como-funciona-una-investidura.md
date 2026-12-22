@@ -4,6 +4,8 @@ seccion: actualidad
 icono: 🗳️
 fecha: 2026-12-03
 resumen: Ganar las elecciones no te convierte en presidente. Te explico cómo se elige a un presidente, y también a un alcalde, cuando nadie tiene mayoría.
+dato: 48 h
+dato_texto: entre la 1ª y la 2ª votación
 ---
 
 En España **no votamos directamente al presidente** del Gobierno ni al de una comunidad autónoma. Votamos un parlamento, y es ese parlamento quien elige al presidente en una votación que se llama **investidura**. Por eso, después de unas elecciones, se habla tanto de pactos.

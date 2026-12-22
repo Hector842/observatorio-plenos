@@ -4,6 +4,8 @@ seccion: explica
 icono: 🏛️
 fecha: 2026-12-15
 resumen: El PSOE fue el partido con más concejales en 2023, pero gobiernan PP y Siempre Don Benito. Te explicamos cómo es posible, cómo funciona el pacto y por qué la alcaldía ha cambiado de manos.
+dato: 11
+dato_texto: concejales hacen falta para gobernar
 ---
 
 Si te preguntan quién gobierna Don Benito, la respuesta es: **el PP y Siempre Don Benito, juntos**. La alcaldesa es **Elisabeth Medina (PP)** desde el **2 de julio de 2025**.

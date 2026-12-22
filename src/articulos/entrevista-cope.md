@@ -4,6 +4,8 @@ seccion: actualidad
 icono: 📻
 fecha: 2026-12-14
 resumen: David Frutos, de COPE Don Benito Villanueva, me ha entrevistado sobre Política de cerca. Aquí te cuento qué vas a encontrar en esta web y por dónde empezar.
+dato: COPE
+dato_texto: me entrevistaron en la radio
 ---
 
 Hoy ha salido en **COPE Don Benito Villanueva** un artículo sobre este proyecto, firmado por **David Frutos**. Lo primero: gracias. A David por interesarse y por el trato, y a la COPE por dar espacio a algo tan pequeño como esto. Para alguien que empezó hace dos semanas, es mucho.

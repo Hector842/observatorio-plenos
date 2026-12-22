@@ -4,6 +4,8 @@ seccion: actualidad
 icono: 🛍️
 fecha: 2026-12-11
 resumen: El Lunes de Pascua y el 26 de diciembre. Te explico quién lo decide, por qué esos días y qué significa para ti, para los comercios y para quien trabaja en ellos.
+dato: 2
+dato_texto: festivos con tiendas abiertas en 2027
 ---
 
 Apunta estas dos fechas: en 2027, los comercios de Don Benito podrán abrir el **lunes 29 de marzo** (Lunes de Pascua) y el **domingo 26 de diciembre**. Lo aprobó el pleno del Ayuntamiento el 30 de noviembre, **por unanimidad**: todos los grupos votaron a favor.

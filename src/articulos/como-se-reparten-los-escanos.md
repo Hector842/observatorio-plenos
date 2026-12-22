@@ -4,6 +4,8 @@ seccion: explica
 icono: 🧮
 fecha: 2026-12-03
 resumen: Votas a una lista, pero ¿cómo se convierten esos votos en concejales o diputados? Te lo explico paso a paso y puedes probarlo tú mismo.
+dato: 3
+dato_texto: pasos para repartir concejales
 ---
 
 En España, cuando votas en unas municipales, autonómicas o generales, no eliges a una persona: eliges una **lista**. Luego los votos de todas las listas se convierten en escaños con un sistema que se llama **ley D'Hondt**, por el jurista belga que lo inventó.

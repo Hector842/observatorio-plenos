@@ -5,11 +5,6 @@ import Pleno from './Pleno.jsx'
 import Seccion from './Seccion.jsx'
 import Articulo from './Articulo.jsx'
 import AcercaDe from './AcercaDe.jsx'
-import PropuestaA from './propuestas/PropuestaA.jsx'
-import PropuestaB from './propuestas/PropuestaB.jsx'
-import PropuestaC from './propuestas/PropuestaC.jsx'
-import PropuestaD from './propuestas/PropuestaD.jsx'
-import PropuestaE from './propuestas/PropuestaE.jsx'
 import { NOMBRE, PIE, SECCIONES, CONTACTO } from './config.js'
 
 // Navegación con "#": #/ portada, #/plenos, #/pleno/<id>, #/explica, #/actualidad, #/articulo/<nombre>, #/acerca
@@ -35,13 +30,6 @@ export default function App() {
     if (!ruta.startsWith('/pleno/') && !ruta.startsWith('/articulo/')) document.title = NOMBRE
   }, [ruta])
 
-  // Propuestas de portada nueva (solo para enseñarlas, no salen en el menú): #/propuesta/a, b, c, d o e
-  const PROPUESTAS = { '/propuesta/a': PropuestaA, '/propuesta/b': PropuestaB, '/propuesta/c': PropuestaC, '/propuesta/d': PropuestaD, '/propuesta/e': PropuestaE }
-  if (PROPUESTAS[ruta]) {
-    const Propuesta = PROPUESTAS[ruta]
-    return <Propuesta />
-  }
-
   let pagina
   const seccion = SECCIONES.find((s) => s.ruta === ruta && s.id !== 'plenos')
   if (ruta === '/plenos') pagina = <Plenos />
@@ -58,7 +46,7 @@ export default function App() {
       <header className="cabecera">
         <div className="contenedor cabecera-fila">
           <a href="#/" className="marca">
-            <span className="marca-logo" aria-hidden="true">◐</span>
+            <span className="marca-logo" aria-hidden="true" />
             <span className="marca-titulo">{NOMBRE}</span>
           </a>
           <button className="menu-boton" onClick={() => setMenuAbierto(!menuAbierto)} aria-label="Menú">

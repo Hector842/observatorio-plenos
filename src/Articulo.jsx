@@ -46,7 +46,6 @@ export default function Articulo({ slug }) {
       <article className="articulo">
         <a href={`#${seccion?.ruta ?? '/'}`} className="volver">← {seccion?.titulo ?? 'Inicio'}</a>
         <header>
-          {articulo.icono && <div className="articulo-icono" aria-hidden="true">{articulo.icono}</div>}
           <h1>{articulo.titulo}</h1>
           {articulo.resumen && <p className="entradilla">{articulo.resumen}</p>}
           <p className="tarjeta-meta">
