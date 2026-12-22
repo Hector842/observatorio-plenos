@@ -110,7 +110,7 @@ export default function Portada() {
             <p>Vídeos y carruseles en Instagram, TikTok y Facebook. Y aquí, el artículo completo.</p>
           </div>
           <div className="pd-redes-der">
-            <p className="pd-usuario">@politicadecerca.db</p>
+            <p className="pd-usuario">Síguenos en redes</p>
             <div className="pd-botones-redes">
               {REDES.map((r) => <a key={r.nombre} href={r.url} target="_blank" rel="noreferrer">{r.nombre}</a>)}
             </div>
