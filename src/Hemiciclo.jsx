@@ -1,6 +1,6 @@
 // Dibuja un hemiciclo (los asientos en semicírculo) con los escaños de cada grupo.
 // grupos: [{ nombre, escanos }]. Los colores son neutros a propósito.
-export const COLORES = ['#1b1a17', '#a8661b', '#8a8377', '#d9a95f', '#4d4840', '#c7c0b2', '#6e4a1c', '#b5ab98']
+export const COLORES = ['#0e1514', '#0f766e', '#8a9a97', '#5eead4', '#3f5653', '#c3d3d0', '#0b3f3b', '#9fd9cf']
 
 function posiciones(total) {
   const filas = Math.max(1, Math.round(Math.sqrt(total / 2.2)))

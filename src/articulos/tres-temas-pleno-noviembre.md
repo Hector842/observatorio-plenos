@@ -4,6 +4,8 @@ seccion: plenos
 icono: 📌
 fecha: 2026-12-13
 resumen: Doce puntos y trece preguntas al gobierno. Si solo tienes cinco minutos, estos son los tres que más notarás en tu día a día.
+dato: 3
+dato_texto: temas del pleno que más notarás
 ---
 
 El pleno del 30 de noviembre trató **doce puntos** y **trece preguntas** de la oposición. Muchos eran trámites: aprobar actas, dar cuenta de cambios en la corporación… Pero tres temas sí se notan en el día a día de cualquiera que viva en Don Benito.

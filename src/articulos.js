@@ -32,6 +32,9 @@ export const ARTICULOS = Object.entries(archivos)
       fecha: datos.fecha || '',
       resumen: datos.resumen || '',
       icono: datos.icono || '',
+      // El dato que sale en grande en la tarjeta de la portada (p. ej. dato: 11 y dato_texto: concejales hacen falta para gobernar)
+      dato: datos.dato || '',
+      datoTexto: datos.dato_texto || '',
       borrador: datos.borrador === 'si' || datos.borrador === 'sí',
       minutos: Math.max(1, Math.round(palabras / 200)),
       cuerpo,

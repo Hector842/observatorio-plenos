@@ -46,7 +46,7 @@ export default function App() {
       <header className="cabecera">
         <div className="contenedor cabecera-fila">
           <a href="#/" className="marca">
-            <span className="marca-logo" aria-hidden="true">◐</span>
+            <span className="marca-logo" aria-hidden="true" />
             <span className="marca-titulo">{NOMBRE}</span>
           </a>
           <button className="menu-boton" onClick={() => setMenuAbierto(!menuAbierto)} aria-label="Menú">

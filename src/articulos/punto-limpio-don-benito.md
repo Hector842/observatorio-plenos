@@ -4,6 +4,8 @@ seccion: actualidad
 icono: ♻️
 fecha: 2026-12-10
 resumen: Ahora lo gestiona una empresa, Minusbarros. La oposición habla de "privatización" y el gobierno lo niega. Te contamos las dos versiones, tal como se dijeron en el pleno.
+dato: 2
+dato_texto: versiones, tal como se dijeron
 ---
 
 El **punto limpio** es el sitio donde se llevan los residuos que no van al contenedor de la calle: muebles, electrodomésticos, escombros pequeños, aceite usado, pilas… Hasta hace poco lo gestionaba directamente el Ayuntamiento de Don Benito. Ahora lo lleva una empresa, **Minusbarros**. El contrato de mantenimiento, limpieza y atención a los usuarios se adjudicó por una resolución de Alcaldía del 29 de septiembre de 2026.

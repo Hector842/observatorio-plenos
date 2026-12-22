@@ -1,82 +1,117 @@
 import { useEffect, useState } from 'react'
-import { cargarTodos, formatearFecha, nombreSesion } from './datos.js'
+import { cargarTodos, formatearFecha } from './datos.js'
 import { ARTICULOS } from './articulos.js'
-import { LEMA, SECCIONES } from './config.js'
-import TarjetaArticulo from './TarjetaArticulo.jsx'
+import { SECCIONES } from './config.js'
+import './portada.css'
 
-const ICONOS = { plenos: '🏛️', explica: '💡', actualidad: '🗞️' }
+// Las preguntas de la portada. Cada una lleva al artículo que la responde (el nombre del archivo .md).
+const PREGUNTAS = [
+  ['¿Quién gobierna Don Benito?', 'quien-gobierna-don-benito'],
+  ['¿Cuánto cobran los concejales?', 'sueldos-concejales-don-benito'],
+  ['¿Qué es un pleno?', 'que-es-un-pleno'],
+  ['¿Qué me toca si tengo 18?', 'pleno-18-anos'],
+]
+
+// Número que sube desde 0 al entrar en la página, como en los vídeos.
+function Contador({ hasta }) {
+  const [n, setN] = useState(0)
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return setN(hasta)
+    let inicio
+    let id
+    const paso = (t) => {
+      inicio ??= t
+      const p = Math.min(1, (t - inicio) / 1100)
+      setN(Math.round(hasta * (1 - (1 - p) ** 3)))
+      if (p < 1) id = requestAnimationFrame(paso)
+    }
+    id = requestAnimationFrame(paso)
+    return () => cancelAnimationFrame(id)
+  }, [hasta])
+  return n
+}
+
+const diaYMes = (iso) => formatearFecha(iso).replace(/ de \d{4}$/, '')
+const nombreSeccion = (id) => SECCIONES.find((s) => s.id === id)?.titulo ?? id
 
 export default function Portada() {
   const [plenos, setPlenos] = useState(null)
-
   useEffect(() => {
     cargarTodos().then(setPlenos).catch(() => setPlenos([]))
   }, [])
 
   const ultimo = plenos?.[0]
   const votados = ultimo?.puntos.filter((p) => p.votacion) ?? []
+  const unanimes = votados.filter((p) => p.votacion.tipo === 'unanimidad').length
+  const pct = (unanimes / Math.max(1, votados.length)) * 100
 
   return (
-    <>
-      <section className="portada-hero">
-        <div className="contenedor">
-          <p className="antetitulo">Don Benito · Extremadura · España</p>
-          <h1>Lo que se decide te afecta. Aquí te lo contamos claro.</h1>
-          <p className="hero-texto">{LEMA} Resúmenes de los plenos del Ayuntamiento, explicaciones de cómo funciona la política y claves de la actualidad, sin rollos y sin tomar partido.</p>
+    <div className="pd">
+      <section className="pd-hero">
+        <div className="contenedor pd-hero-rejilla">
+          <div>
+            <p className="pd-lugar">Don Benito</p>
+            <h1>¿Qué se decide en tu pueblo y cómo te afecta?</h1>
+            <p className="pd-sub">Los plenos del Ayuntamiento, explicados claro y sin tomar partido.</p>
+            <ul className="pd-preguntas">
+              {PREGUNTAS.map(([t, s]) => (
+                <li key={s}><a href={`#/articulo/${s}`}>{t}<span aria-hidden="true">→</span></a></li>
+              ))}
+            </ul>
+          </div>
+          {ultimo && (
+            <a href={`#/pleno/${ultimo.id}`} className="pd-panel">
+              <p className="pd-panel-tit">Último pleno · {diaYMes(ultimo.fecha)}</p>
+              {votados.length > 0 ? (
+                <>
+                  <div className="pd-grande"><Contador hasta={unanimes} /><small> de {votados.length}</small></div>
+                  <p className="pd-grande-txt">votaciones salieron por unanimidad</p>
+                  <div className="pd-barra"><span style={{ '--w': `${pct}%` }} /></div>
+                </>
+              ) : (
+                <p className="pd-grande-txt">{ultimo.resumen_general}</p>
+              )}
+              <div className="pd-mini">
+                <div><strong><Contador hasta={ultimo.puntos.length} /></strong>puntos</div>
+                <div><strong><Contador hasta={ultimo.ruegos_y_preguntas?.length ?? 0} /></strong>preguntas al gobierno</div>
+              </div>
+              <span className="pd-panel-ir">Ver qué se votó →</span>
+            </a>
+          )}
         </div>
       </section>
 
       <div className="contenedor">
-        <section className="secciones-rejilla">
-          {SECCIONES.map((s) => (
-            <a key={s.id} href={`#${s.ruta}`} className="seccion-tarjeta">
-              <span className="seccion-icono" aria-hidden="true">{ICONOS[s.id] ?? '•'}</span>
-              <h2>{s.titulo}</h2>
-              <p>{s.descripcion}</p>
-              <span className="leer-mas">Entrar →</span>
-            </a>
-          ))}
-        </section>
-
-        {ultimo && (
-          <section className="bloque">
-            <div className="bloque-cabecera">
-              <h2>Último pleno</h2>
-              <a href="#/plenos">Ver todos</a>
-            </div>
-            <a href={`#/pleno/${ultimo.id}`} className="destacado">
-              <div className="destacado-fecha">
-                <span className="dia">{Number(ultimo.fecha.slice(8, 10))}</span>
-                <span className="mes">{formatearFecha(ultimo.fecha).split(' de ').slice(1).join(' ')}</span>
-              </div>
-              <div className="destacado-cuerpo">
-                <div className="tarjeta-meta">
-                  <span>{nombreSesion(ultimo.tipo)}</span>
-                </div>
-                <p className="destacado-resumen">{ultimo.resumen_general}</p>
-                <ul className="mini-cifras">
-                  <li><strong>{ultimo.puntos.length}</strong> puntos</li>
-                  <li><strong>{votados.length}</strong> votaciones</li>
-                  <li><strong>{ultimo.ruegos_y_preguntas?.length ?? 0}</strong> preguntas al gobierno</li>
-                </ul>
-              </div>
-            </a>
-          </section>
-        )}
-
-        {ARTICULOS.length > 0 && (
-          <section className="bloque">
-            <div className="bloque-cabecera">
-              <h2>Para entenderlo</h2>
-            </div>
-            <div className="rejilla-articulos">
-              {ARTICULOS.slice(0, 6).map((a) => (
-                <TarjetaArticulo key={a.slug} articulo={a} />
-              ))}
-            </div>
-          </section>
-        )}
+        <h2 className="pd-h2">Lo último, en un dato</h2>
+        <div className="pd-rejilla">
+          {ARTICULOS.slice(0, 6).map((a, i) => {
+            const num = a.dato || `${a.minutos} min`
+            const txt = a.dato ? a.datoTexto : 'de lectura'
+            return (
+              <a key={a.slug} href={`#/articulo/${a.slug}`} className={`pd-tarjeta pd-t${i % 3}`}>
+                <span className="pd-sec">{nombreSeccion(a.seccion)}</span>
+                <span className={num.length > 5 ? 'pd-num pd-largo' : 'pd-num'}>{num}</span>
+                <span className="pd-num-txt">{txt}</span>
+                <h3>{a.titulo}</h3>
+                <span className="pd-leer">Leer · {a.minutos} min</span>
+              </a>
+            )
+          })}
+        </div>
+        <nav className="pd-secciones">
+          {SECCIONES.map((s) => <a key={s.id} href={`#${s.ruta}`}>{s.titulo} →</a>)}
+        </nav>
       </div>
-    </>
+
+      <section className="pd-redes">
+        <div className="contenedor pd-redes-fila">
+          <div>
+            <h2>Cada pleno, en 30 segundos</h2>
+            <p>Vídeos y carruseles en Instagram y TikTok. Y aquí, el artículo completo.</p>
+          </div>
+          <p className="pd-usuario">@politicadecerca.db</p>
+        </div>
+      </section>
+    </div>
   )
 }

@@ -4,6 +4,8 @@ seccion: plenos
 icono: 📅
 fecha: 2026-12-22
 resumen: El presupuesto más alto de su historia, el adiós a la fusión con Villanueva, la Ciudad Deportiva Pedro Porro, la Semana Santa y rebajas de impuestos para crear empleo. Lo más importante que votó el pleno este año.
+dato: 5
+dato_texto: decisiones que marcaron 2026
 ---
 
 Se acaba 2026 y hemos repasado lo que ha votado el pleno de Don Benito durante el año. Estas son las **cinco decisiones** que más van a notarse en la ciudad, en orden de fecha.
