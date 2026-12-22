@@ -36,7 +36,7 @@ export default function App() {
   else if (ruta.startsWith('/pleno/')) pagina = <Pleno id={decodeURIComponent(ruta.slice(7))} />
   else if (ruta.startsWith('/articulo/')) pagina = <Articulo slug={decodeURIComponent(ruta.slice(10))} />
   else if (seccion) pagina = <Seccion seccion={seccion} />
-  else if (ruta === '/acerca') pagina = <AcercaDe />
+  else if (ruta === '/acerca' || ruta === '/acerca/colaborar') pagina = <AcercaDe ancla={ruta === '/acerca/colaborar' ? 'colaborar' : null} />
   else pagina = <Portada />
 
   const activa = (r) => (ruta === r || (r === '/plenos' && ruta.startsWith('/pleno/')) ? 'activo' : '')
@@ -80,6 +80,7 @@ export default function App() {
               <a key={s.id} href={`#${s.ruta}`}>{s.titulo}</a>
             ))}
             <a href="#/acerca">Sobre el proyecto</a>
+            <a href="#/acerca/colaborar">Colaboraciones</a>
           </nav>
         </div>
       </footer>

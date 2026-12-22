@@ -1,10 +1,16 @@
+import { useEffect } from 'react'
 import { CONTACTO, NOMBRE } from './config.js'
 
 // ✍️ Esta página es tuya: cámbiala como quieras para que suene a ti.
 // Está basada en lo que conté en la entrevista de COPE Don Benito Villanueva (diciembre de 2026).
 const COPE = 'https://donbenito.com/hector-montero-el-joven-de-don-benito-que-quiere-acercar-la-politica-local-a-los-ciudadanos/'
 
-export default function AcercaDe() {
+export default function AcercaDe({ ancla }) {
+  // #/acerca/colaborar baja directamente al apartado de colaboraciones
+  useEffect(() => {
+    if (ancla) document.getElementById(ancla)?.scrollIntoView()
+  }, [ancla])
+
   return (
     <div className="contenedor pagina">
       <article className="articulo texto">
@@ -62,6 +68,18 @@ export default function AcercaDe() {
             <a href={COPE} target="_blank" rel="noreferrer">Leer el artículo</a> ·{' '}
             <a href="#/articulo/entrevista-cope">Lo que conté aquí</a>
           </li>
+        </ul>
+
+        <h2 id="colaborar">Colaboraciones</h2>
+        <p>
+          Si tienes un comercio, una empresa o una asociación y te gustaría colaborar con {NOMBRE}, escríbeme
+          {CONTACTO ? <> a <a href={`mailto:${CONTACTO}?subject=Colaboración`}><strong>{CONTACTO}</strong></a></> : null} y
+          lo hablamos. Para que el proyecto siga siendo independiente, hay tres cosas que no cambian:
+        </p>
+        <ul>
+          <li>Nadie que colabore decide ni revisa lo que cuento.</li>
+          <li>No acepto colaboraciones de partidos políticos, de instituciones públicas ni de empresas que trabajan para el Ayuntamiento.</li>
+          <li>Cualquier colaboración aparece señalada como tal, para que se vea claro.</li>
         </ul>
 
         <h2>Síguelo y escríbeme</h2>
