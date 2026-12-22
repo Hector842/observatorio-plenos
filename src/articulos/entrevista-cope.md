@@ -44,7 +44,7 @@ Cada mes, el resumen del pleno de Don Benito. Más adelante me gustaría ampliar
 
 ## Cómo seguirlo
 
-- 📱 Instagram y TikTok: **@politicadecerca.db**
+- 📱 Instagram: **@politicadecerca.db** · TikTok: **@politicadecerca.d**
 - 💬 ¿Hay algo del pueblo que quieras entender? ¿Eres de otro pueblo y te gustaría que contara sus plenos? Escríbeme a [hector8420xd@gmail.com](mailto:hector8420xd@gmail.com) o déjalo en comentarios.
 
 Gracias por pasarte. Y gracias otra vez, David.

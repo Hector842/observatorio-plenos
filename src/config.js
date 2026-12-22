@@ -40,6 +40,6 @@ export const SECCIONES = [
 // Redes sociales: salen como botones en la portada y en el pie de todas las páginas.
 export const REDES = [
   { nombre: 'Instagram', url: 'https://www.instagram.com/politicadecerca.db/' },
-  { nombre: 'TikTok', url: 'https://www.tiktok.com/@politicadecerca.db' },
+  { nombre: 'TikTok', url: 'https://www.tiktok.com/@politicadecerca.d' },
   { nombre: 'Facebook', url: 'https://www.facebook.com/politicadecercadb' },
 ]

@@ -78,7 +78,7 @@ export default function AcercaDe({ ancla }) {
 
         <h2>Síguelo y escríbeme</h2>
         <p>
-          En Instagram y TikTok estoy como <strong>@politicadecerca.db</strong>. ¿Has visto un error? ¿Hay algo del pueblo
+          En Instagram estoy como <strong>@politicadecerca.db</strong> y en TikTok como <strong>@politicadecerca.d</strong>. ¿Has visto un error? ¿Hay algo del pueblo
           que quieras entender? ¿Eres de otro pueblo y te gustaría que contara sus plenos?
           {CONTACTO ? <> Escríbeme a <a href={`mailto:${CONTACTO}`}><strong>{CONTACTO}</strong></a>. Me ayuda mucho saberlo.</> : ' Me ayuda mucho saberlo.'}
         </p>
