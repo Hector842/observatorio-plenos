@@ -5,7 +5,7 @@ import Pleno from './Pleno.jsx'
 import Seccion from './Seccion.jsx'
 import Articulo from './Articulo.jsx'
 import AcercaDe from './AcercaDe.jsx'
-import { NOMBRE, PIE, SECCIONES, CONTACTO } from './config.js'
+import { NOMBRE, PIE, SECCIONES, CONTACTO, REDES } from './config.js'
 
 // Navegación con "#": #/ portada, #/plenos, #/pleno/<id>, #/explica, #/actualidad, #/articulo/<nombre>, #/acerca
 function leerRuta() {
@@ -70,6 +70,9 @@ export default function App() {
           <div>
             <p className="pie-marca">{NOMBRE}</p>
             <p>{PIE}</p>
+            <p className="pie-redes">
+              {REDES.map((r) => <a key={r.nombre} href={r.url} target="_blank" rel="noreferrer">{r.nombre}</a>)}
+            </p>
             {CONTACTO && <p className="pie-contacto">¿Un error o una idea? Escríbeme a <a href={`mailto:${CONTACTO}`}>{CONTACTO}</a></p>}
           </div>
           <nav className="pie-enlaces">

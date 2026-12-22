@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { cargarTodos, formatearFecha } from './datos.js'
 import { ARTICULOS } from './articulos.js'
-import { SECCIONES } from './config.js'
+import { SECCIONES, REDES } from './config.js'
 import './portada.css'
 
 // Las preguntas de la portada. Cada una lleva al artículo que la responde (el nombre del archivo .md).
@@ -107,9 +107,14 @@ export default function Portada() {
         <div className="contenedor pd-redes-fila">
           <div>
             <h2>Cada pleno, en 30 segundos</h2>
-            <p>Vídeos y carruseles en Instagram y TikTok. Y aquí, el artículo completo.</p>
+            <p>Vídeos y carruseles en Instagram, TikTok y Facebook. Y aquí, el artículo completo.</p>
           </div>
-          <p className="pd-usuario">@politicadecerca.db</p>
+          <div className="pd-redes-der">
+            <p className="pd-usuario">@politicadecerca.db</p>
+            <div className="pd-botones-redes">
+              {REDES.map((r) => <a key={r.nombre} href={r.url} target="_blank" rel="noreferrer">{r.nombre}</a>)}
+            </div>
+          </div>
         </div>
       </section>
     </div>
