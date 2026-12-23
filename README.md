@@ -4,7 +4,9 @@ Web de divulgación política desde Don Benito. Tiene tres secciones: **Plenos d
 - cada pleno es un archivo JSON en `public/plenos/`;
 - cada artículo es un archivo Markdown (`.md`) en `src/articulos/`.
 
-Nombre, lema, contacto, pie y secciones se cambian en `src/config.js`.
+Nombre, lema, contacto, redes, pie y secciones se cambian en `src/config.js`.
+
+**Dirección de la web: https://politicadecerca.vercel.app** (desde el 23 de diciembre de 2026). La antigua, `observatorio-plenos.vercel.app`, redirige sola a la nueva (lo hace Vercel, en Settings → Domains). El repositorio de GitHub sigue llamándose `observatorio-plenos`.
 
 ---
 
