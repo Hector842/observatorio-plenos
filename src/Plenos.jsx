@@ -40,7 +40,7 @@ export default function Plenos() {
                 <h3>{formatearFecha(p.fecha)}</h3>
                 <p className="tarjeta-resumen">{p.resumen_general}</p>
                 <p className="tarjeta-datos">
-                  {p.puntos.length} puntos · {votados} votaciones · {p.ruegos_y_preguntas?.length ?? 0} ruegos y preguntas
+                  {p.puntos.length} {p.puntos.length === 1 ? 'punto' : 'puntos'} · {votados} votaciones · {p.ruegos_y_preguntas?.length ?? 0} ruegos y preguntas
                 </p>
               </a>
             </li>
