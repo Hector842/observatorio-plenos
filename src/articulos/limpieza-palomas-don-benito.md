@@ -20,7 +20,7 @@ Habló la concejala **Yolanda Tomillo Ramos**, que llevó fotos de distintas zon
 - **Barrios:** las quejas llegan de todos, pero en los de las afueras "el abandono es total". Según ella, se cuidan más la plaza y sus alrededores.
 - **Contenedores y polígonos:** contenedores llenos durante días, bolsas en el suelo, ratas y cucarachas. También hojas acumuladas, peligrosas para personas mayores o con movilidad reducida.
 - **Parques:** mobiliario roto o quemado en el Tierno Galván y abandono en la charca de las Albercas.
-- **De quién es la culpa:** no de los trabajadores, sino de la gestión del gobierno, que según el PSOE gasta más que nunca en limpieza y privatiza servicios.
+- **De quién es la culpa:** no de los trabajadores, sino de la gestión del gobierno, que según el PSOE ha subido 2 millones de euros el presupuesto de Agrimusa, la empresa municipal de limpieza, y privatiza servicios sin que se note.
 
 ## Lo que responde el gobierno (PP y Siempre Don Benito)
 
