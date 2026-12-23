@@ -10,13 +10,15 @@ dato_texto: ausencias en un día, según el gobierno
 
 **Agrimusa** es la empresa municipal de Don Benito: es del Ayuntamiento y se encarga, entre otras cosas, de la limpieza de las calles y del mantenimiento de parques y jardines. En el [pleno extraordinario del 22 de diciembre](#/articulo/limpieza-palomas-don-benito) se convocó un debate sobre la limpieza y se acabó hablando mucho de ella.
 
-## El dato: 51 ausencias en un día
+## 📊 El dato: 51 ausencias en un día
 
 El concejal **Miguel Ángel Adámez Segovia** (Siempre Don Benito) contó que, según le trasladó el consejero delegado de la empresa, un día de este mes **51 personas no fueron a trabajar**. Dijo que con cerca de un **20 % de absentismo** es muy difícil que funcione bien cualquier empresa, pública o privada.
 
+[[ausencias-agrimusa]]
+
 **Ojo con la palabra.** Que alguien falte no dice por qué falta: puede ser una baja médica, un permiso u otro motivo. En el pleno no se explicó cuántas ausencias eran de cada tipo.
 
-## Por qué pasa, según el PSOE
+## 🗣️ Por qué pasa, según el PSOE
 
 La concejala **Yolanda Tomillo Ramos** dijo que hay que preguntarse por la causa:
 
@@ -25,7 +27,7 @@ La concejala **Yolanda Tomillo Ramos** dijo que hay que preguntarse por la causa
 - El consejero delegado que puso el gobierno **ha empeorado la situación**.
 - Según ella, la empresa está **"al borde de la quiebra"** y al PP le interesa que vaya mal para privatizarla.
 
-## Por qué pasa, según el gobierno
+## 🏛️ Por qué pasa, según el gobierno
 
 **Ángel Luis Valadés Hurtado** (PP), presidente de Agrimusa, y Adámez respondieron que los problemas son heredados de la etapa del PSOE:
 
@@ -34,16 +36,9 @@ La concejala **Yolanda Tomillo Ramos** dijo que hay que preguntarse por la causa
 - Valadés sitúa el origen en el **despido de la gerente** en aquella etapa, que según dijo los juzgados declararon nulo.
 - Adámez acusó al PSOE de tener **un año en un cajón** un informe sobre 40 y tantos trabajadores en fraude de ley, es decir, con contratos que no se ajustaban a la norma. Tomillo protestó desde su sitio, pero ya no tenía turno para responder.
 
-## Las dos versiones, de un vistazo
+[[versiones-agrimusa]]
 
-| | Oposición (PSOE) | Gobierno (PP y SDB) |
-|---|---|---|
-| ¿Por qué falta gente? | Por el mal trato y el desánimo | Hay que estudiar la razón, pero así es difícil trabajar |
-| Sueldos desiguales | Los mantiene el gobierno actual | Los permitió el gobierno anterior |
-| ¿De cuándo es el problema? | Ha ido a peor con este gobierno | Viene de la etapa del PSOE |
-| Futuro | El PP quiere privatizarla | Convenio nuevo en enero |
-
-## Lo que no quedó claro
+## ❓ Lo que no quedó claro
 
 - **Los motivos de las 51 ausencias.**
 - **Las cuentas de la empresa.** El PSOE habló de quiebra, pero en el pleno no se enseñaron cifras y el gobierno no contestó a esa frase en concreto.
