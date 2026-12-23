@@ -6,7 +6,6 @@ fecha: 2026-12-23
 resumen: Los 350 diputados elegidos el 29 de noviembre han estrenado legislatura y han votado a su presidenta. Te explicamos qué se ha decidido, quién representa a Badajoz y cuándo habrá investidura.
 dato: 186
 dato_texto: votos para la nueva presidenta del Congreso
-borrador: si
 ---
 
 Este miércoles, 23 de diciembre de 2026, se han constituido las Cortes: el **Congreso** y el **Senado** que salieron de las elecciones del 29 de noviembre. Empieza así la **XVI legislatura**.
