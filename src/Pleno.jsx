@@ -87,7 +87,7 @@ export default function Pleno({ id }) {
         <h2 className="seccion-titulo">Resumen</h2>
         <p className="resumen-general">{pleno.resumen_general}</p>
         <ul className="cifras">
-          <li><strong>{pleno.puntos.length}</strong> puntos</li>
+          <li><strong>{pleno.puntos.length}</strong> {pleno.puntos.length === 1 ? 'punto' : 'puntos'}</li>
           <li><strong>{votados.length}</strong> votaciones</li>
           <li><strong>{unanimes}</strong> por unanimidad</li>
           <li><strong>{pleno.ruegos_y_preguntas?.length ?? 0}</strong> ruegos y preguntas</li>

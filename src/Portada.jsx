@@ -43,6 +43,7 @@ export default function Portada() {
   const ultimo = plenos?.[0]
   const votados = ultimo?.puntos.filter((p) => p.votacion) ?? []
   const unanimes = votados.filter((p) => p.votacion.tipo === 'unanimidad').length
+  const preguntas = ultimo?.ruegos_y_preguntas?.length ?? 0
   const pct = (unanimes / Math.max(1, votados.length)) * 100
 
   return (
@@ -69,13 +70,13 @@ export default function Portada() {
                   <div className="pd-barra"><span style={{ '--w': `${pct}%` }} /></div>
                 </>
               ) : (
-                <p className="pd-grande-txt">{ultimo.resumen_general}</p>
+                <p className="pd-grande-txt">{ultimo.titular ?? ultimo.resumen_general}</p>
               )}
               <div className="pd-mini">
-                <div><strong><Contador hasta={ultimo.puntos.length} /></strong>puntos</div>
-                <div><strong><Contador hasta={ultimo.ruegos_y_preguntas?.length ?? 0} /></strong>preguntas al gobierno</div>
+                <div><strong><Contador hasta={ultimo.puntos.length} /></strong>{ultimo.puntos.length === 1 ? 'punto' : 'puntos'}</div>
+                {preguntas > 0 && <div><strong><Contador hasta={preguntas} /></strong>preguntas al gobierno</div>}
               </div>
-              <span className="pd-panel-ir">Ver qué se votó →</span>
+              <span className="pd-panel-ir">{votados.length > 0 ? 'Ver qué se votó' : 'Ver qué se dijo'} →</span>
             </a>
           )}
         </div>
