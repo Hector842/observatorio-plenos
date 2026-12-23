@@ -206,3 +206,135 @@ export function CincoCosas() {
     </div>
   )
 }
+
+// Tarjetas con icono, cifra y texto. datos: [{ icono, titulo, cifra, texto }]
+function Tarjetas({ titulo, datos, pie }) {
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">{titulo}</p>
+      <div className="tipos tipos-tres">
+        {datos.map((d) => (
+          <div key={d.titulo} className="tipo">
+            {d.icono && <span className="tipo-icono" aria-hidden="true">{d.icono}</span>}
+            {d.cifra && <span className="tipo-cifra">{d.cifra}</span>}
+            <strong>{d.titulo}</strong>
+            {d.texto && <span className="tipo-texto">{d.texto}</span>}
+          </div>
+        ))}
+      </div>
+      {pie && <p className="nota">{pie}</p>}
+    </div>
+  )
+}
+
+// Fila de iconos con algunos destacados: "1 de cada 5", "1 de 4"…
+function DeCada({ titulo, icono, total, destacados, texto, pie }) {
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">{titulo}</p>
+      <div className="de-cada" role="img" aria-label={`${destacados} de ${total}`}>
+        {Array.from({ length: total }, (_, i) => (
+          <span key={i} className={i < destacados ? 'on' : ''}>{icono}</span>
+        ))}
+      </div>
+      <p className="de-cada-texto">{texto}</p>
+      {pie && <p className="nota">{pie}</p>}
+    </div>
+  )
+}
+
+// Lo que dice cada parte, pregunta a pregunta y con el mismo espacio.
+function DosVersiones({ filas }) {
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">Las dos versiones, de un vistazo</p>
+      {filas.map((f) => (
+        <div key={f.tema} className="versiones">
+          <p className="versiones-tema">{f.icono} {f.tema}</p>
+          <div><span>PSOE (oposición)</span>{f.oposicion}</div>
+          <div><span>PP y SDB (gobierno)</span>{f.gobierno}</div>
+        </div>
+      ))}
+      <p className="nota">SDB: Siempre Don Benito.</p>
+    </div>
+  )
+}
+
+export function PlenoLimpiezaCifras() {
+  return (
+    <Tarjetas
+      titulo="El pleno, en tres cifras"
+      datos={[
+        { icono: '⏱️', cifra: '31 min', titulo: 'de debate' },
+        { icono: '📋', cifra: '1', titulo: 'solo tema: la limpieza' },
+        { icono: '🗳️', cifra: '0', titulo: 'votaciones: era un debate' },
+      ]}
+    />
+  )
+}
+
+export function PalomasProbado() {
+  return (
+    <Tarjetas
+      titulo="Lo que se ha probado con las palomas"
+      datos={[
+        { icono: '🌾', titulo: 'Pienso' },
+        { icono: '🪤', titulo: 'Jaulas' },
+        { icono: '🦅', titulo: 'Halcones' },
+      ]}
+      pie="Según contó Miguel Ángel Adámez (Siempre Don Benito) en el pleno."
+    />
+  )
+}
+
+export function Barredoras() {
+  return (
+    <DeCada
+      titulo="Las barredoras de Agrimusa"
+      icono="🧹"
+      total={4}
+      destacados={1}
+      texto="Solo 1 de las 4 funciona de forma aceptable"
+      pie="Según Ángel Luis Valadés (PP), con datos de los técnicos de Agrimusa."
+    />
+  )
+}
+
+export function VersionesLimpieza() {
+  return (
+    <DosVersiones
+      filas={[
+        { icono: '📍', tema: '¿Es general?', oposicion: 'Sí, en todos los barrios.', gobierno: 'No, son momentos puntuales.' },
+        { icono: '📅', tema: '¿Desde cuándo?', oposicion: 'Es de ahora: las aceras no estaban así en 2019.', gobierno: 'Los problemas vienen de años anteriores.' },
+        { icono: '🐦', tema: '¿Y las palomas?', oposicion: 'Se soluciona limpiando.', gobierno: 'Se limpia, pero vuelven a manchar.' },
+        { icono: '🔎', tema: '¿Por qué pasa?', oposicion: 'Mala gestión y privatizaciones.', gobierno: 'Máquinas averiadas, incivismo y problemas heredados.' },
+      ]}
+    />
+  )
+}
+
+export function AusenciasAgrimusa() {
+  return (
+    <DeCada
+      titulo="Qué significa un 20 % de absentismo"
+      icono="🧍"
+      total={5}
+      destacados={1}
+      texto="De cada 5 personas, falta 1"
+      pie="Cerca del 20 %, según Miguel Ángel Adámez (Siempre Don Benito) en el pleno."
+    />
+  )
+}
+
+export function VersionesAgrimusa() {
+  return (
+    <DosVersiones
+      filas={[
+        { icono: '👤', tema: '¿Por qué falta gente?', oposicion: 'Por el mal trato y el desánimo.', gobierno: 'Habría que estudiar la razón, pero así es difícil que funcione.' },
+        { icono: '💶', tema: 'Sueldos desiguales', oposicion: 'Los mantiene el gobierno actual.', gobierno: 'Los permitió el gobierno anterior.' },
+        { icono: '📅', tema: '¿De cuándo es el problema?', oposicion: 'Ha ido a peor con este gobierno.', gobierno: 'Viene de la etapa del PSOE.' },
+        { icono: '🔮', tema: 'El futuro', oposicion: 'El PP quiere privatizarla.', gobierno: 'Convenio renovado en enero.' },
+      ]}
+    />
+  )
+}

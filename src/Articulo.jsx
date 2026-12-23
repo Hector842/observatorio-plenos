@@ -4,7 +4,7 @@ import { NOMBRE, SECCIONES } from './config.js'
 import { formatearFecha } from './datos.js'
 import CalculadoraDhondt from './CalculadoraDhondt.jsx'
 import { HemicicloPleno, HemicicloDonBenito2023 } from './Hemiciclo.jsx'
-import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno, FechasApertura, PasosReglamento, TresTemas, SueldosAlcaldia, TiposDedicacion, CincoCosas } from './Esquemas.jsx'
+import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno, FechasApertura, PasosReglamento, TresTemas, SueldosAlcaldia, TiposDedicacion, CincoCosas, PlenoLimpiezaCifras, PalomasProbado, Barredoras, VersionesLimpieza, AusenciasAgrimusa, VersionesAgrimusa } from './Esquemas.jsx'
 import TarjetaArticulo from './TarjetaArticulo.jsx'
 
 // Piezas interactivas que se pueden meter en un artículo escribiendo [[nombre]] en una línea sola.
@@ -20,6 +20,12 @@ const PIEZAS = {
   'sueldos-alcaldia': SueldosAlcaldia,
   'tipos-dedicacion': TiposDedicacion,
   'cinco-cosas': CincoCosas,
+  'pleno-limpieza-cifras': PlenoLimpiezaCifras,
+  'palomas-probado': PalomasProbado,
+  barredoras: Barredoras,
+  'versiones-limpieza': VersionesLimpieza,
+  'ausencias-agrimusa': AusenciasAgrimusa,
+  'versiones-agrimusa': VersionesAgrimusa,
   'hemiciclo-2023': HemicicloDonBenito2023,
 }
 
