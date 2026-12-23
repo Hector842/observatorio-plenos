@@ -3,8 +3,8 @@ import { buscarArticulo, trocear, articulosDe } from './articulos.js'
 import { NOMBRE, SECCIONES } from './config.js'
 import { formatearFecha } from './datos.js'
 import CalculadoraDhondt from './CalculadoraDhondt.jsx'
-import { HemicicloPleno, HemicicloDonBenito2023 } from './Hemiciclo.jsx'
-import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno, FechasApertura, PasosReglamento, TresTemas, SueldosAlcaldia, TiposDedicacion, CincoCosas, PlenoLimpiezaCifras, PalomasProbado, Barredoras, VersionesLimpieza, AusenciasAgrimusa, VersionesAgrimusa } from './Esquemas.jsx'
+import { HemicicloPleno, HemicicloDonBenito2023, HemicicloCongreso2026 } from './Hemiciclo.jsx'
+import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno, FechasApertura, PasosReglamento, TresTemas, SueldosAlcaldia, TiposDedicacion, CincoCosas, PlenoLimpiezaCifras, PalomasProbado, Barredoras, VersionesLimpieza, AusenciasAgrimusa, VersionesAgrimusa, VotosPresidenciaCongreso, MesaCongreso2026, PasosTrasConstitucion } from './Esquemas.jsx'
 import TarjetaArticulo from './TarjetaArticulo.jsx'
 
 // Piezas interactivas que se pueden meter en un artículo escribiendo [[nombre]] en una línea sola.
@@ -27,6 +27,10 @@ const PIEZAS = {
   'ausencias-agrimusa': AusenciasAgrimusa,
   'versiones-agrimusa': VersionesAgrimusa,
   'hemiciclo-2023': HemicicloDonBenito2023,
+  'hemiciclo-congreso-2026': HemicicloCongreso2026,
+  'votos-presidencia-congreso': VotosPresidenciaCongreso,
+  'mesa-congreso-2026': MesaCongreso2026,
+  'pasos-tras-constitucion': PasosTrasConstitucion,
 }
 
 export default function Articulo({ slug }) {

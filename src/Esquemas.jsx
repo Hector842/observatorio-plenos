@@ -338,3 +338,54 @@ export function VersionesAgrimusa() {
     />
   )
 }
+
+export function VotosPresidenciaCongreso() {
+  return (
+    <Barras
+      titulo="Votación para presidir el Congreso"
+      datos={[
+        { etiqueta: 'Cayetana Álvarez de Toledo (PP)', valor: 186, texto: '186', destacar: true },
+        { etiqueta: 'Francina Armengol (PSOE)', valor: 157, texto: '157' },
+        { etiqueta: 'En blanco', valor: 7, texto: '7' },
+      ]}
+      pie="Votaron los 350 diputados. Hacían falta 176 para ganar en la primera votación."
+    />
+  )
+}
+
+export function MesaCongreso2026() {
+  const partidos = [
+    { nombre: 'PP', n: 3, texto: 'Presidencia, una vicepresidencia y una secretaría.' },
+    { nombre: 'PSOE', n: 3, texto: 'Dos vicepresidencias y una secretaría.' },
+    { nombre: 'Vox', n: 2, texto: 'Una vicepresidencia y una secretaría.' },
+    { nombre: 'ERC', n: 1, texto: 'Una secretaría.' },
+  ]
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">Los 9 puestos de la Mesa</p>
+      <div className="tipos">
+        {partidos.map((p) => (
+          <div key={p.nombre} className="tipo">
+            <strong>{p.nombre}</strong>
+            <span className="tipo-cifra">{p.n}</span>
+            <span className="tipo-texto">{p.texto}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+export function PasosTrasConstitucion() {
+  return (
+    <Pasos
+      titulo="De hoy a la investidura"
+      pasos={[
+        { titulo: 'Se forman los grupos parlamentarios', texto: 'Los partidos tienen cinco días para registrarlos.' },
+        { titulo: 'El Rey habla con los partidos', texto: 'Las consultas se esperan para el 28 y el 29 de diciembre. Después propone un candidato.' },
+        { titulo: 'Debate y votación de investidura', texto: 'Aún no tiene fecha. Se espera para enero, después de Reyes.' },
+        { icono: '🗳️', titulo: 'Hay presidente del Gobierno', texto: 'Con 176 síes en la primera votación o, 48 horas después, con más síes que noes.', final: true },
+      ]}
+    />
+  )
+}

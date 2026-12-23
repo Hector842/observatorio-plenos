@@ -79,3 +79,25 @@ export function HemicicloDonBenito2023() {
     </div>
   )
 }
+
+// El Congreso que salió de las generales del 29 de noviembre de 2026.
+export function HemicicloCongreso2026() {
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">Los 350 diputados del nuevo Congreso</p>
+      <Hemiciclo
+        total={350}
+        grupos={[
+          { nombre: 'PP (con UPN)', escanos: 134 },
+          { nombre: 'PSOE', escanos: 117 },
+          { nombre: 'Vox', escanos: 52 },
+          { nombre: 'ERC', escanos: 11 },
+          { nombre: 'Frente Amplio', escanos: 10 },
+          { nombre: 'EH Bildu', escanos: 7 },
+          { nombre: 'Otros', escanos: 19 },
+        ]}
+      />
+      <p className="nota">Otros: Junts 5, Adelante Andalucía 4, Compromís 3, PNV 3, BNG 2 y Coalición Canaria 2. Los asientos van ordenados por número de escaños, no por dónde se sienta cada grupo.</p>
+    </div>
+  )
+}
