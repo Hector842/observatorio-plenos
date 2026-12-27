@@ -4,7 +4,7 @@ import { NOMBRE, SECCIONES } from './config.js'
 import { formatearFecha } from './datos.js'
 import CalculadoraDhondt from './CalculadoraDhondt.jsx'
 import { HemicicloPleno, HemicicloDonBenito2023, HemicicloCongreso2026 } from './Hemiciclo.jsx'
-import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno, FechasApertura, PasosReglamento, TresTemas, SueldosAlcaldia, TiposDedicacion, CincoCosas, PlenoLimpiezaCifras, PalomasProbado, Barredoras, VersionesLimpieza, AusenciasAgrimusa, VersionesAgrimusa, VotosPresidenciaCongreso, MesaCongreso2026, PasosTrasConstitucion } from './Esquemas.jsx'
+import { EsquemaInvestidura, EsquemaAlcalde, PasosPleno, FechasApertura, PasosReglamento, TresTemas, SueldosAlcaldia, TiposDedicacion, CincoCosas, PlenoLimpiezaCifras, PalomasProbado, Barredoras, VersionesLimpieza, AusenciasAgrimusa, VersionesAgrimusa, VotosPresidenciaCongreso, MesaCongreso2026, PasosTrasConstitucion, TicketExtremadura2027, VersionesExtremadura2027 } from './Esquemas.jsx'
 import TarjetaArticulo from './TarjetaArticulo.jsx'
 
 // Piezas interactivas que se pueden meter en un artículo escribiendo [[nombre]] en una línea sola.
@@ -31,6 +31,8 @@ const PIEZAS = {
   'votos-presidencia-congreso': VotosPresidenciaCongreso,
   'mesa-congreso-2026': MesaCongreso2026,
   'pasos-tras-constitucion': PasosTrasConstitucion,
+  'ticket-extremadura-2027': TicketExtremadura2027,
+  'versiones-extremadura-2027': VersionesExtremadura2027,
 }
 
 export default function Articulo({ slug }) {

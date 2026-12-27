@@ -389,3 +389,42 @@ export function PasosTrasConstitucion() {
     />
   )
 }
+
+export function TicketExtremadura2027() {
+  return (
+    <Barras
+      titulo="Los 24 € al día, repartidos"
+      datos={[
+        { etiqueta: 'Sanidad y dependencia', valor: 9.19, texto: '9,19 €', destacar: true },
+        { etiqueta: 'Políticas económicas', valor: 5.12, texto: '5,12 €' },
+        { etiqueta: 'Educación', valor: 4.5, texto: '4,50 €' },
+        { etiqueta: 'Resto de políticas sociales', valor: 2.5, texto: '2,50 €' },
+        { etiqueta: 'Todo lo demás', valor: 2.7, texto: '2,70 €' },
+      ]}
+      pie="Media por persona y día. Cuenta propia: cada partida entre 1.055.980 habitantes y 365 días."
+    />
+  )
+}
+
+export function VersionesExtremadura2027() {
+  const versiones = [
+    { nombre: 'PP', cifra: 'A favor', texto: 'Las llama el «Gordo de Navidad». Las defiende como «pagando menos y recibiendo más».' },
+    { nombre: 'Vox', cifra: 'A favor', texto: 'Acusa a la oposición de querer «ahogar fiscalmente a las empresas y familias».' },
+    { nombre: 'PSOE', cifra: 'En contra', texto: 'Dice que «el primer premio» es para las eléctricas y que las cuentas están infladas.' },
+    { nombre: 'Unidas por Extremadura', cifra: 'En contra', texto: 'Las llama «un farol» y ve «ridículo» el efecto de la rebaja del IRPF.' },
+  ]
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">Qué dice cada grupo</p>
+      <div className="tipos">
+        {versiones.map((v) => (
+          <div key={v.nombre} className="tipo">
+            <strong>{v.nombre}</strong>
+            <span className="tipo-cifra">{v.cifra}</span>
+            <span className="tipo-texto">{v.texto}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
