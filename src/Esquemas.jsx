@@ -428,3 +428,60 @@ export function VersionesExtremadura2027() {
     </div>
   )
 }
+
+export function QuienEligePresidente() {
+  return (
+    <Tarjetas
+      titulo="Quién hace qué"
+      datos={[
+        { icono: '🗳️', titulo: 'Tú', texto: 'Eliges a los 350 diputados del Congreso.' },
+        { icono: '👑', titulo: 'El Rey', texto: 'Escucha a los partidos y propone un candidato.' },
+        { icono: '🏛️', titulo: 'El Congreso', texto: 'Vota sí o no al candidato. Es quien decide.' },
+      ]}
+    />
+  )
+}
+
+export function AgendaConsultas2026() {
+  const dias = [
+    { titulo: 'Lunes 28 de diciembre', cifra: '6 partidos', texto: 'UPN, Coalición Canaria, Municipalistas Primero Canarias, PNV, Compromís y Frente Amplio.' },
+    { titulo: 'Martes 29 de diciembre', cifra: '3 partidos', texto: 'Vox, PSOE y PP, los tres con más diputados. El PP, el más votado, cierra la ronda.' },
+  ]
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">La agenda: nueve reuniones en dos días</p>
+      <div className="tipos">
+        {dias.map((d) => (
+          <div key={d.titulo} className="tipo">
+            <strong>{d.titulo}</strong>
+            <span className="tipo-cifra">{d.cifra}</span>
+            <span className="tipo-texto">{d.texto}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+export function SegundasVotaciones() {
+  return (
+    <>
+      <Barras
+        titulo="Mariano Rajoy, 29 de octubre de 2016 (2.ª votación)"
+        datos={[
+          { etiqueta: 'Sí', valor: 170, texto: '170', destacar: true },
+          { etiqueta: 'No', valor: 111, texto: '111' },
+          { etiqueta: 'Abstención', valor: 68, texto: '68' },
+        ]}
+      />
+      <Barras
+        titulo="Pedro Sánchez, 7 de enero de 2020 (2.ª votación)"
+        datos={[
+          { etiqueta: 'Sí', valor: 167, texto: '167', destacar: true },
+          { etiqueta: 'No', valor: 165, texto: '165' },
+          { etiqueta: 'Abstención', valor: 18, texto: '18' },
+        ]}
+      />
+    </>
+  )
+}
