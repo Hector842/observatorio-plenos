@@ -3,7 +3,7 @@ titulo: Don Benito puede empezar 2027 sin presupuesto nuevo. ¿Y ahora qué?
 seccion: actualidad
 icono: 🏛️
 fecha: 2026-12-30
-resumen: El pleno para aprobar las cuentas de 2027 se suspendió el 28 de diciembre, y hay otro convocado para el jueves 31 a las 8:30. Mientras no haya otras, el Ayuntamiento funciona con las de 2026, y parte del dinero nuevo tiene que esperar.
+resumen: El pleno para aprobar las cuentas de 2027 se suspendió el 28 de diciembre, y, según la COPE, hay otro convocado para el jueves 31 a las 8:30. Mientras no haya otras, el Ayuntamiento funciona con las de 2026, y parte del dinero nuevo tiene que esperar.
 dato: 610.000 €
 dato_texto: previstos en 2027 para Groizard, Primero de Mayo y otras calles
 ---
@@ -56,10 +56,12 @@ La oposición lo ve de otra manera:
 
 ## El tercer intento: jueves 31 de diciembre
 
+Según la COPE, hay dos citas convocadas para este jueves:
+
 [[agenda-31-diciembre]]
 
 - **El gobierno** asegura que la Junta se celebrará aunque no vaya la oposición y que el presupuesto se aprobará ese día.
-- **El PSOE y Violeta Casado** no tienen previsto acudir a la Junta. El PSOE no descarta presentar alegaciones o impugnarlo.
+- **El PSOE y Violeta Casado** no tienen previsto acudir a la Junta de Agrimusa de las 8:00, según la COPE. La noticia no dice si irán al pleno de las 8:30. El PSOE no descarta presentar alegaciones o impugnarlo.
 
 ## Qué falta para que haya presupuesto
 

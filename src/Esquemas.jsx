@@ -553,7 +553,7 @@ export function PasosPresupuestoDonBenito() {
 export function Agenda31Diciembre() {
   return (
     <Tarjetas
-      titulo="Convocado para el jueves 31"
+      titulo="Jueves 31, según la COPE"
       datos={[
         { icono: '🧹', cifra: '8:00', titulo: 'Junta General de Agrimusa', texto: 'Las cuentas de la empresa municipal.' },
         { icono: '🏛️', cifra: '8:30', titulo: 'Pleno extraordinario', texto: 'El presupuesto de Don Benito para 2027.' },
