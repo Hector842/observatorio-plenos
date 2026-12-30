@@ -3,7 +3,7 @@ titulo: Don Benito puede empezar 2027 sin presupuesto nuevo. ¿Y ahora qué?
 seccion: actualidad
 icono: 🏛️
 fecha: 2026-12-30
-resumen: El pleno para aprobar las cuentas de 2027 se suspendió el 28 de diciembre, y, según la COPE, hay otro convocado para el jueves 31 a las 8:30. Mientras no haya otras, el Ayuntamiento funciona con las de 2026, y parte del dinero nuevo tiene que esperar.
+resumen: El pleno para aprobar las cuentas de 2027 se suspendió el 28 de diciembre. Según la COPE, hay otro convocado para el jueves 31 a las 8:30. Mientras no haya cuentas nuevas, el Ayuntamiento funciona con las de 2026, y parte del dinero nuevo tiene que esperar.
 dato: 610.000 €
 dato_texto: previstos en 2027 para Groizard, Primero de Mayo y otras calles
 ---
