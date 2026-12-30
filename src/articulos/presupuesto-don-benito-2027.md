@@ -1,16 +1,16 @@
 ---
-titulo: Don Benito empieza 2027 sin presupuesto nuevo. ¿Y ahora qué?
+titulo: Don Benito puede empezar 2027 sin presupuesto nuevo. ¿Y ahora qué?
 seccion: actualidad
 icono: 🏛️
 fecha: 2026-12-30
-resumen: El pleno para aprobar las cuentas de 2027 se suspendió el 28 de diciembre. El Ayuntamiento sigue funcionando con las de 2026, pero parte del dinero nuevo tiene que esperar.
+resumen: El pleno para aprobar las cuentas de 2027 se suspendió el 28 de diciembre. Mientras no haya otras, el Ayuntamiento funciona con las de 2026, y parte del dinero nuevo tiene que esperar.
 dato: 610.000 €
 dato_texto: previstos en 2027 para Groizard, Primero de Mayo y otras calles
 ---
 
 El 28 de diciembre estaba previsto un pleno extraordinario para aprobar el presupuesto de Don Benito para 2027: **49.745.400 €**, un 3,81 % más que el de 2026. No se llegó a votar.
 
-Eso no significa que el Ayuntamiento cierre el 1 de enero. Significa que empieza el año con las cuentas del anterior.
+Eso no significa que el Ayuntamiento cierre el 1 de enero. Mientras no haya presupuesto nuevo, funciona con las cuentas del año anterior.
 
 ## Qué pasa a partir del 1 de enero
 
@@ -42,7 +42,7 @@ El PSOE critica además las fechas. Recuerda que en 2023 el pleno acordó intent
 
 [[pasos-presupuesto-don-benito]]
 
-Por esos plazos, el presupuesto de 2027 no puede estar en vigor el 1 de enero, se celebre cuando se celebre el pleno.
+Aunque el pleno lo votara antes de que acabe el año, después vienen los 15 días de exposición y la publicación. Hasta entonces se seguiría con las cuentas de 2026.
 
 Hay otro detalle: el gobierno está **en minoría**. Si todos los demás concejales votan en contra, no le basta con sus votos.
 
