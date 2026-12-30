@@ -485,3 +485,79 @@ export function SegundasVotaciones() {
     </>
   )
 }
+
+export function ProrrogaDonBenito() {
+  return (
+    <Tarjetas
+      titulo="Con el presupuesto prorrogado"
+      datos={[
+        { icono: '✅', titulo: 'Sigue', texto: 'El día a día: sueldos, limpieza y servicios que ya estaban en las cuentas de 2026.' },
+        { icono: '⏸️', titulo: 'Espera', texto: 'Las cantidades nuevas que solo están en el presupuesto de 2027.' },
+        { icono: '🚫', titulo: 'No se prorroga', texto: 'Lo que debía terminar en 2026 o se pagaba con ingresos reservados para eso.' },
+      ]}
+    />
+  )
+}
+
+export function EsperaDonBenito() {
+  return (
+    <Barras
+      titulo="Previsto para 2027"
+      datos={[
+        { etiqueta: 'Campo Celestino Mera (zona de la grada)', valor: 1000000, texto: '≈ 1 millón €' },
+        { etiqueta: 'Groizard, Primero de Mayo y otras calles', valor: 610000, texto: '610.000 €', destacar: true },
+        { etiqueta: 'Piscina climatizada', valor: 596200, texto: '596.200 €', destacar: true },
+        { etiqueta: 'Red de agua', valor: 470000, texto: '≈ 470.000 €' },
+        { etiqueta: 'Zona verde de La Zarza', valor: 400000, texto: '400.000 €' },
+      ]}
+      pie="Son solo algunas partidas, según el Ayuntamiento. En total prevé 8,28 millones en inversiones."
+    />
+  )
+}
+
+export function VersionesPresupuestoDonBenito() {
+  const versiones = [
+    { nombre: 'PSOE y Violeta Casado', cifra: 'Faltaba información', texto: 'Dicen que no tenían toda la documentación de Agrimusa para estudiar las cuentas. El PSOE había pedido suspender la reunión.' },
+    { nombre: 'PP y Siempre Don Benito', cifra: 'Faltó la oposición', texto: 'Dicen que los papeles se podían consultar en el Ayuntamiento y que, como no acudieron, no hubo asistentes suficientes.' },
+  ]
+  return (
+    <div className="grafico">
+      <p className="grafico-titulo">Las dos versiones, de un vistazo</p>
+      <div className="tipos">
+        {versiones.map((v) => (
+          <div key={v.nombre} className="tipo">
+            <strong>{v.nombre}</strong>
+            <span className="tipo-cifra">{v.cifra}</span>
+            <span className="tipo-texto">{v.texto}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+export function PasosPresupuestoDonBenito() {
+  return (
+    <Pasos
+      titulo="El camino del presupuesto"
+      pasos={[
+        { icono: '🧹', titulo: 'Junta General de Agrimusa', texto: 'Tiene que ver las cuentas de la empresa municipal.' },
+        { icono: '🗳️', titulo: 'Pleno: aprobación inicial', texto: 'Los concejales debaten y votan.' },
+        { icono: '📢', titulo: '15 días de exposición pública', si: 'Si nadie reclama, queda aprobado del todo.', no: 'Si hay reclamaciones, el pleno tiene un mes para resolverlas.' },
+        { icono: '📗', titulo: 'Se publica y entra en vigor', final: true },
+      ]}
+    />
+  )
+}
+
+export function Agenda31Diciembre() {
+  return (
+    <Tarjetas
+      titulo="Jueves 31, según la COPE"
+      datos={[
+        { icono: '🧹', cifra: '8:00', titulo: 'Junta General de Agrimusa', texto: 'Las cuentas de la empresa municipal.' },
+        { icono: '🏛️', cifra: '8:30', titulo: 'Pleno extraordinario', texto: 'El presupuesto de Don Benito para 2027.' },
+      ]}
+    />
+  )
+}
