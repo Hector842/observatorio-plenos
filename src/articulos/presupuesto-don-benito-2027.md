@@ -3,7 +3,7 @@ titulo: Don Benito puede empezar 2027 sin presupuesto nuevo. ¿Y ahora qué?
 seccion: actualidad
 icono: 🏛️
 fecha: 2026-12-30
-resumen: El pleno para aprobar las cuentas de 2027 se suspendió el 28 de diciembre, y la reunión previa ha vuelto a fallar este miércoles. Mientras no haya otras, el Ayuntamiento funciona con las de 2026, y parte del dinero nuevo tiene que esperar.
+resumen: El pleno para aprobar las cuentas de 2027 se suspendió el 28 de diciembre, y hay otro convocado para el jueves 31 a las 8:30. Mientras no haya otras, el Ayuntamiento funciona con las de 2026, y parte del dinero nuevo tiene que esperar.
 dato: 610.000 €
 dato_texto: previstos en 2027 para Groizard, Primero de Mayo y otras calles
 ---
@@ -47,17 +47,27 @@ El gobierno lo ha valorado en un vídeo en directo:
 - **Ángel Luis Valadés** (PP), presidente de Agrimusa, dice que asistir es una obligación de los concejales y que la documentación estaba disponible en la secretaría desde la primera convocatoria. Cree que el PSOE y Violeta Casado buscan que no se celebre el pleno.
 - También ha anunciado que pedirá que consten las ausencias, para valorar si hay responsabilidades. Según él, una persona sí justificó la suya.
 - El gobierno reconoce que faltó algo de documentación. Lo considera un error que asume, y sostiene que la convocatoria es legal.
-- Asegura que el presupuesto se aprobará y que «solo es cuestión de tiempo».
 
-La oposición ya explicó el lunes por qué no acudió a la primera reunión: dice que no tenía la documentación necesaria para estudiar las cuentas.
+La oposición lo ve de otra manera:
+
+- **Manuel Gómez** (PSOE) dice que la documentación llegó incompleta y desordenada: de un archivo de 21 páginas recibieron 12.
+- También sostiene que las convocatorias están mal hechas, porque entre una y otra deben pasar al menos 48 horas.
+- **Violeta Casado** (grupo mixto) recuerda el acuerdo del pleno para evitar sesiones en Navidad. También cuenta que Pilar Aparicio, la otra concejala del grupo mixto, lamenta no poder estar.
+
+## El tercer intento: jueves 31 de diciembre
+
+[[agenda-31-diciembre]]
+
+- **El gobierno** asegura que la Junta se celebrará aunque no vaya la oposición y que el presupuesto se aprobará ese día.
+- **El PSOE y Violeta Casado** no tienen previsto acudir a la Junta. El PSOE no descarta presentar alegaciones o impugnarlo.
 
 ## Qué falta para que haya presupuesto
 
 [[pasos-presupuesto-don-benito]]
 
-Aunque el pleno lo votara antes de que acabe el año, después vienen los 15 días de exposición y la publicación. Hasta entonces se seguiría con las cuentas de 2026.
+Aunque el pleno lo apruebe el 31 de diciembre, después vienen los 15 días de exposición y la publicación. Hasta entonces se seguiría con las cuentas de 2026.
 
-Hay otro detalle: el gobierno está **en minoría**. Si todos los demás concejales votan en contra, no le basta con sus votos.
+Hay otro detalle: el gobierno está **en minoría**. Si van todos los concejales y los demás votan en contra, no le basta con sus votos. Por eso importa quién asista al pleno.
 
 ## Para saber más
 
@@ -68,6 +78,6 @@ Hay otro detalle: el gobierno está **en minoría**. Si todos los demás conceja
 
 - **Cifras del presupuesto:** [Ayuntamiento de Don Benito, 23 de diciembre](https://www.donbenito.es/noticias/cerca-de-50-millones-de-presupuesto-deuda-cero-y-mas-de-20-millones-de-remanente-asi-son-las-cuentas-de-don-benito-para-2027/).
 - **Versión del gobierno:** [Ayuntamiento de Don Benito, 28 de diciembre](https://www.donbenito.es/noticias/el-equipo-de-gobierno-lamenta-no-haber-podido-debatir-las-cuentas-de-2027-por-la-ausencia-del-psoe-y-de-violeta-casado-en-la-junta-de-agrimusa/) y [donbenito.com, 29 de diciembre](https://donbenito.com/el-ayuntamiento-de-don-benito-niega-haber-ocultado-informacion-sobre-agrimusa-y-atribuye-a-la-oposicion-el-aplazamiento-del-pleno-de-los-presupuestos/).
-- **Reunión del 30 de diciembre:** valoración del gobierno municipal, emitida en directo por el Ayuntamiento de Don Benito.
+- **Reunión del 30 de diciembre:** valoración del gobierno municipal, emitida en directo por el Ayuntamiento de Don Benito, y [crónica de donbenito.com](https://donbenito.com/la-historia-interminable-la-junta-general-de-agrimusa-vuelve-a-no-poder-celebrarse-y-la-aprobacion-de-los-presupuestos-en-el-ultimo-dia-del-ano-esta-en-el-aire/).
 - **Versión de la oposición:** nota de prensa del PSOE de Don Benito del 28 de diciembre y [donbenito.com, 28 de diciembre](https://donbenito.com/suspendido-el-pleno-extraordinario-para-aprobar-los-presupuestos-de-don-benito-por-falta-de-quorum-en-junta-general-de-agrimusa-el-psoe-y-violeta-casado-denuncian-falta-de-informacion-e-improvisacion/).
 - **Qué dice la ley:** [artículo 169 de la Ley Reguladora de las Haciendas Locales](https://www.supercontable.com/informacion/IAE/Articulo_169_Real_Decreto_Ley_2-2004-_de_5_de_.html) y [artículo 21 del Real Decreto 500/1990](https://www.boe.es/eli/es/rd/1990/04/20/500/con).
