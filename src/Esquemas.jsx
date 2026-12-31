@@ -561,3 +561,16 @@ export function Agenda31Diciembre() {
     />
   )
 }
+
+export function PlenoPresupuestoCifras() {
+  return (
+    <Tarjetas
+      titulo="El presupuesto, en tres cifras"
+      datos={[
+        { icono: '💶', cifra: '49,7 M€', titulo: 'En total', texto: 'Con las cuentas de Agrimusa incluidas.' },
+        { icono: '🧍', cifra: '≈ 1.300 €', titulo: 'Por vecino', texto: 'El total dividido entre los 37.771 habitantes de 2024. No es lo que paga cada uno.' },
+        { icono: '📢', cifra: '15 días', titulo: 'Para alegar', texto: 'Antes de que pueda entrar en vigor.' },
+      ]}
+    />
+  )
+}
