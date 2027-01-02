@@ -502,15 +502,33 @@ export function ProrrogaDonBenito() {
 export function EsperaDonBenito() {
   return (
     <Barras
-      titulo="Previsto para 2027"
+      titulo="Inversiones previstas para 2027"
       datos={[
-        { etiqueta: 'Campo Celestino Mera (zona de la grada)', valor: 1000000, texto: '≈ 1 millón €' },
-        { etiqueta: 'Groizard, Primero de Mayo y otras calles', valor: 610000, texto: '610.000 €', destacar: true },
-        { etiqueta: 'Piscina climatizada', valor: 596200, texto: '596.200 €', destacar: true },
-        { etiqueta: 'Red de agua', valor: 470000, texto: '≈ 470.000 €' },
-        { etiqueta: 'Zona verde de La Zarza', valor: 400000, texto: '400.000 €' },
+        { etiqueta: '🛒 Mercado de Abastos (con fondos europeos)', valor: 1000000, texto: 'más de 1 millón €', destacar: true },
+        { etiqueta: '⚽ Campo Celestino Mera: gradas y vestuarios', valor: 1000000, texto: '≈ 1 millón €', destacar: true },
+        { etiqueta: '🏗️ Rehabilitar CETARSA', valor: 692000, texto: '692.000 €' },
+        { etiqueta: '🛣️ Groizard, Primero de Mayo y otras calles', valor: 610000, texto: '610.000 €', destacar: true },
+        { etiqueta: '🏊 Piscina climatizada', valor: 596200, texto: '596.200 €' },
+        { etiqueta: '🏢 Instalaciones de CEPANSA', valor: 504000, texto: '504.000 €' },
+        { etiqueta: '🚰 Red de agua potable', valor: 470000, texto: '≈ 470.000 €' },
+        { etiqueta: '🌳 Zona verde del aparcamiento de La Zarza', valor: 400000, texto: '400.000 €', destacar: true },
+        { etiqueta: '🏛️ Conservar edificios municipales', valor: 400000, texto: '400.000 €' },
+        { etiqueta: '🦆 Lago de Las Albercas', valor: 250000, texto: '250.000 €', destacar: true },
       ]}
-      pie="Son solo algunas partidas, según el Ayuntamiento. En total prevé 8,28 millones en inversiones."
+      pie="Cifras del Ayuntamiento. No es la lista completa. Destacadas, las que salen en el vídeo."
+    />
+  )
+}
+
+export function InversionesDeCada() {
+  return (
+    <DeCada
+      titulo="¿Cuánto es para inversiones?"
+      icono="💶"
+      total={6}
+      destacados={1}
+      texto="1 de cada 6 euros: 8,28 de los 49,7 millones del presupuesto."
+      pie="El resto se reparte entre los demás gastos del Ayuntamiento."
     />
   )
 }

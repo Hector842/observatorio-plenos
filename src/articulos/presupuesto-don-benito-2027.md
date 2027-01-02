@@ -14,6 +14,23 @@ Falta un paso para que se pueda usar: 15 días para que cualquier vecino present
 
 [[pleno-presupuesto-cifras]]
 
+## En qué se quiere invertir
+
+Las inversiones son el dinero para obras, arreglos y equipamiento. El gobierno local (PP y Siempre Don Benito) ha previsto **8.281.946,94 €** para 2027.
+
+[[inversiones-de-cada]]
+
+Estas son algunas de las que ha detallado el Ayuntamiento:
+
+[[espera-don-benito]]
+
+Dos cantidades suben respecto a lo que había:
+
+- La de la **zona verde de La Zarza** es el doble que hasta ahora.
+- La de **conservar edificios municipales** pasa de 120.000 a 400.000 €.
+
+**Presupuestado no es lo mismo que hecho.** Que una obra esté en las cuentas quiere decir que hay dinero previsto para ella, no que esté empezada ni que vaya a terminarse este año. Además, ese dinero nuevo se podrá usar cuando el presupuesto entre en vigor.
+
 ## Así ha sido el pleno
 
 El pleno se ha celebrado a las 8:30 en el Salón de Plenos, con dos puntos en el orden del día. Los asientos de la oposición estaban vacíos.
@@ -54,14 +71,6 @@ Su ausencia también es motivo de discusión:
 [[pasos-presupuesto-don-benito]]
 
 Después del pleno vienen los 15 días de exposición y la publicación. Hasta entonces se sigue con las cuentas de 2026.
-
-## En qué se quiere gastar
-
-Estas son algunas de las cantidades que el gobierno local (PP y Siempre Don Benito) ha puesto en las cuentas de 2027:
-
-[[espera-don-benito]]
-
-Ese dinero nuevo se podrá usar cuando el presupuesto entre en vigor.
 
 ## Qué pasa a partir del 1 de enero
 
